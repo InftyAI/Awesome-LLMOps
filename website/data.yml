@@ -412,6 +412,11 @@ categories:
       repo_url: https://github.com/mlc-ai/xgrammar
   - name: Simulator
     items:
+    - name: VidaiMock
+      description: The High Performance LLM Native Mock Server
+      homepage_url: https://vidaicontrol.com/developers/mock/
+      logo: vidaimock.png
+      repo_url: https://github.com/vidaiUK/VidaiMock
     - name: Vidur
       description: A large-scale simulation framework for LLM inference
       homepage_url: https://github.com/microsoft/vidur

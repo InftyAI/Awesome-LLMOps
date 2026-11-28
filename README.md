@@ -139,6 +139,7 @@
 
 ### Simulator
 
+* **[VidaiMock](https://github.com/vidaiUK/VidaiMock)**: The High Performance LLM Native Mock Server ![Stars](https://img.shields.io/github/stars/vidaiUK/VidaiMock.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/vidaiUK/VidaiMock?color=green) ![LastCommit](https://img.shields.io/github/last-commit/vidaiUK/VidaiMock?color=green)
 * **[Vidur](https://github.com/microsoft/vidur)**: A large-scale simulation framework for LLM inference ![Stars](https://img.shields.io/github/stars/microsoft/vidur.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/microsoft/vidur?color=green) ![LastCommit](https://img.shields.io/github/last-commit/microsoft/vidur?color=green)
 
 ### Benchmark
