@@ -1095,6 +1095,14 @@ categories:
       homepage_url: https://nextchat.club/
       logo: nextchat.png
       repo_url: https://github.com/ChatGPTNextWeb/NextChat
+    - name: Off Grid AI Desktop
+      description: Your private, on-device personal AI assistant for macOS, Windows
+        and Linux. Chat, create, search files, and connect tools with local models.
+        Includes an OpenAI-compatible API. Opt-in Pro sees, remembers, reflects, and
+        acts with your approval, for one payment. No cloud or account.
+      homepage_url: https://getoffgridai.co
+      logo: off-grid-ai-desktop.png
+      repo_url: https://github.com/off-grid-ai/OGAD
     - name: opcode
       description: A powerful GUI app and Toolkit for Claude Code - Create custom
         agents, manage interactive Claude Code sessions, run secure background agents,
