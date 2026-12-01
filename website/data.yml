@@ -614,6 +614,13 @@ categories:
       homepage_url: https://cuga.dev
       logo: cuga.png
       repo_url: https://github.com/cuga-project/cuga-agent
+    - name: Directed Growing Sheet (DGS)
+      description: A JSON-first workflow engine for LLM agents with dynamically generated
+        directed graphs, node-level ReAct, reusable skill graphs, auditable memory,
+        and human-in-the-loop execution.
+      homepage_url: https://github.com/unscttp/Directed-Growing-Sheet
+      logo: default.png
+      repo_url: https://github.com/unscttp/Directed-Growing-Sheet
     - name: fast-agent
       description: Define, Prompt and Test MCP enabled Agents and Workflows
       homepage_url: https://github.com/evalstate/fast-agent
