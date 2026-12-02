@@ -427,6 +427,13 @@ categories:
       homepage_url: https://dm-as-guardrails.raxitlabs.com
       logo: default.png
       repo_url: https://github.com/raxITlabs/decision-models-as-guardrails
+    - name: Destiny Verify & Apple M4 Pro LLM Benchmarks
+      description: Destiny by Nandai Jewels — Native Apple Silicon AI workspace, Live
+        Legal Trader, SEO & AEO Autopilot, Minisites, MIT verification CLI, CycloneDX
+        1.6 SBOM & SLSA schemas (Team J5BH67967P)
+      homepage_url: https://nandai.org/benchmarks
+      logo: destiny-verify--apple-m4-pro-llm-benchmarks.png
+      repo_url: https://github.com/karany97/destiny
     - name: genai-bench
       description: Genai-bench is a powerful benchmark tool designed for comprehensive
         token-level performance evaluation of large language model (LLM) serving systems.
