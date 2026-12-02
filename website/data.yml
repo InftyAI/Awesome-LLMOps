@@ -543,6 +543,13 @@ categories:
       homepage_url: https://docs.ragas.io/en/stable/
       logo: ragas.png
       repo_url: https://github.com/explodinggradients/ragas
+    - name: Supposing
+      description: 'Open-source document ranking with LLM judges: a model compares
+        documents two at a time against a rubric written in plain words, and returns
+        a ranking with a confidence interval on every place.'
+      homepage_url: https://app.supposing.app/docs/
+      logo: supposing.png
+      repo_url: https://github.com/simulplatform-ai/supposing
     - name: Weave
       description: Weave is a toolkit for developing AI-powered applications, built
         by Weights & Biases.
