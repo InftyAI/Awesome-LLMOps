@@ -419,6 +419,12 @@ categories:
       repo_url: https://github.com/microsoft/vidur
   - name: Benchmark
     items:
+    - name: b300-inference-benchmark
+      description: Measured vLLM inference throughput and latency on one NVIDIA B300
+        288 GB GPU (CC BY 4.0)
+      homepage_url: https://everxcloud.ai/en/reports/b300-inference-benchmark-2026-11
+      logo: everxcloud.png
+      repo_url: https://github.com/everxcloud/b300-inference-benchmark
     - name: Decision Models as Guardrails
       description: Can a decision model replace your guardrail? Open benchmark of
         19 systems (Jev, Clef, Strands Deciders, the Perplexity and OpenAI Decisions
