@@ -1241,6 +1241,14 @@ categories:
       homepage_url: https://befailproof.ai
       logo: default.png
       repo_url: https://github.com/FailproofAI/failproofai
+    - name: inferdiff
+      description: 'Zero-dependency Python 3.11+ CLI for streaming LLM API wire diagnostics
+        (inferdiff doctor / inferdiff diff): catches silent HTTP 200 truncations, broken
+        tool-call JSON, buffered fake SSE relays, usage drops, and TTFT/benchmark illusions,
+        with offline HTML frame waterfalls.'
+      homepage_url: https://github.com/ApacheWang/inferdiff
+      logo: default.png
+      repo_url: https://github.com/ApacheWang/inferdiff
     - name: Latitude
       description: Latitude is the open-source ai monitoring platform.
       homepage_url: https://latitude.so
