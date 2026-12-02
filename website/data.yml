@@ -445,6 +445,12 @@ categories:
       homepage_url: https://github.com/kubernetes-sigs/inference-perf
       logo: k8s.png
       repo_url: https://github.com/kubernetes-sigs/inference-perf
+    - name: llm-gateway-bench
+      description: 'Open, user-perspective benchmark for LLM API gateways: 直连性 · 稳定性
+        · 速度 · 价格 · 信任合规'
+      homepage_url: https://cuihuan.github.io/llm-gateway-bench/
+      logo: default.png
+      repo_url: https://github.com/cuihuan/llm-gateway-bench
     - name: multi-lora-bench
       description: 'How many LoRA adapters can one 24 GB GPU serve? 39 Qwen3-8B adapters
         on an A30 with vLLM: scripts, flags and raw results.'
