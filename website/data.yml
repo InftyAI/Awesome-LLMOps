@@ -972,6 +972,12 @@ categories:
       homepage_url: https://aixle.com/labs/flow
       logo: aixle-flow.png
       repo_url: https://github.com/AixleHQ/flow
+    - name: AssetFeed MCP
+      description: 'Hosted MCP server from AssetFeed: market data and AI text detection
+        in one connection.'
+      homepage_url: https://assetfeed.com/mcp
+      logo: assetfeed-mcp.png
+      repo_url: https://github.com/assetfeed/assetfeed-mcp
     - name: Beads
       description: Beads - A memory upgrade for your coding agent
       homepage_url: https://github.com/steveyegge/beads
