@@ -305,6 +305,12 @@ categories:
       homepage_url: https://docs.konghq.com/gateway/latest/
       logo: kong.png
       repo_url: https://github.com/Kong/kong
+    - name: QuCelerate AI Gateway
+      description: 'Self-hosted AI gateway: one API in front of OpenAI, Anthropic,
+        Bedrock, Azure and Gemini, with budgets, rate limits, routing and tracing.'
+      homepage_url: https://gateway.qucelerate.com
+      logo: default.png
+      repo_url: https://github.com/qucelerate/ai-gateway
   - name: LLM Router
     items:
     - name: AI Gateway
