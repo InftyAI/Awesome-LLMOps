@@ -793,7 +793,7 @@ categories:
       repo_url: https://github.com/google-gemini/gemini-cli
     - name: Mercury CLI
       description: Open-source terminal coding agent for macOS, Linux and Windows
-        with parallel sessions, isolated git worktree crewmates, 22 model providers,
+        with parallel sessions, isolated git worktree crewmates, 80+ model providers,
         project memory, LSP, and a DAP debugger.
       homepage_url: https://mercury-cli.ai
       logo: default.png
