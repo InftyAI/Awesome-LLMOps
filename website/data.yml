@@ -702,6 +702,14 @@ categories:
       homepage_url: https://github.com/codelion/openevolve
       logo: openevolve.png
       repo_url: https://github.com/codelion/openevolve
+    - name: PromptPotter
+      description: Prompt optimization by LLM-driven program evolution. Evolves the
+        prompt and the pipeline's parameters together against your labeled data, cuts
+        losing candidates early, and shows every measurement behind the winner. Open
+        source.
+      homepage_url: https://promptpotter.com
+      logo: promptpotter.png
+      repo_url: https://github.com/PromptPotter/prompt-potter-optimizer
     - name: ShinkaEvolve
       description: null
       homepage_url: https://github.com/SakanaAI/ShinkaEvolve
