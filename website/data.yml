@@ -320,6 +320,12 @@ categories:
       homepage_url: https://www.getmaxim.ai/bifrost
       logo: bifrost
       repo_url: https://github.com/maximhq/bifrost
+    - name: ClawRouter
+      description: Open-source LLM router and local OpenAI-compatible proxy for AI
+        agents; picks a model for each request on-device across about 90 models.
+      homepage_url: https://github.com/BlockRunAI/ClawRouter
+      logo: default.png
+      repo_url: https://github.com/BlockRunAI/ClawRouter
     - name: Doubleword Control Layer
       description: The world’s fastest AI model gateway (450x less overhead than LiteLLM).
         Unified access to LLMs across endpoints (openAI, self-hosted, etc.) behind
@@ -378,6 +384,13 @@ categories:
       homepage_url: https://github.com/lm-sys/routellm
       logo: lmsys.png
       repo_url: https://github.com/lm-sys/routellm
+    - name: router-core
+      description: Constraint-first LLM routing library; filters models on hard
+        requirements, then ranks on task fit, cost, speed and reliability, locally
+        and deterministically.
+      homepage_url: https://github.com/BlockRunAI/router-core
+      logo: default.png
+      repo_url: https://github.com/BlockRunAI/router-core
     - name: Swobu
       description: Local AI gateway for routing clients across providers, regions,
         accounts, and local models.
