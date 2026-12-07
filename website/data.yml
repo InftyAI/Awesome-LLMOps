@@ -334,6 +334,15 @@ categories:
       homepage_url: https://docs.ferrolabs.ai
       logo: ferro-labs-ai-gateway.png
       repo_url: https://github.com/ferro-labs/ai-gateway
+    - name: freelm
+      description: 'Free LLM API for Python & Node.js: a free-only, lightweight LiteLLM/OpenRouter
+        alternative. One OpenAI-compatible client and local /v1 endpoint over Gemini,
+        Groq, OpenRouter, Cloudflare, NIM, Z.ai, Cohere, Requesty & Kilo, with LLM
+        fallback and key rotation. Runs Claude Code and Codex CLI on free models.
+        Works with no API keys.'
+      homepage_url: https://shahriarlabs.com/products/freelm/
+      logo: freelm.png
+      repo_url: https://github.com/shihabshahrier/freelm
     - name: Hebo AI Gateway
       description: OpenAI-compatible /chat/completions, /embeddings & /models endpoints
       homepage_url: https://hebo.ai/gateway
