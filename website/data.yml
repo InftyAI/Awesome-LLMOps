@@ -1027,6 +1027,15 @@ categories:
       homepage_url: https://www.switchagents.ai
       logo: default.png
       repo_url: https://github.com/sandbox-quantum/switch
+    - name: Traigent
+      description: 'Use Claude Code or Codex to auto-tune and optimize AI agents:
+        build LLM evals, then tune prompts, model selection and retrieval settings
+        for accuracy, cost and latency. Every trial is scored and kept as evidence.
+        Open-source Python SDK for LLM evaluation and agent optimization, with a local
+        MCP server.'
+      homepage_url: https://traigent.ai
+      logo: default.png
+      repo_url: https://github.com/Traigent/Traigent
     - name: Vulnify MCP
       description: 'MCP server for Vulnify: MCP clients such as Claude and Cursor
         check an agent action and get ALLOW, REVIEW or BLOCK. Hosted at mcp.vulnify.io
