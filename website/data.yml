@@ -310,7 +310,7 @@ categories:
         routing, API key management, usage tracking, rate limiting. Self-hosted. Zero
         knowledge of your prompts.
       homepage_url: https://voidllm.ai
-      logo: default.png
+      logo: voidllm.svg
       repo_url: https://github.com/voidmind-io/voidllm
   - name: LLM Router
     items:
