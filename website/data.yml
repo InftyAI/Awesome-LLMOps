@@ -305,6 +305,13 @@ categories:
       homepage_url: https://docs.konghq.com/gateway/latest/
       logo: kong.png
       repo_url: https://github.com/Kong/kong
+    - name: VoidLLM
+      description: Privacy-first LLM proxy and AI gateway - load balancing, multi-provider
+        routing, API key management, usage tracking, rate limiting. Self-hosted. Zero
+        knowledge of your prompts.
+      homepage_url: https://voidllm.ai
+      logo: default.png
+      repo_url: https://github.com/voidmind-io/voidllm
   - name: LLM Router
     items:
     - name: AI Gateway
