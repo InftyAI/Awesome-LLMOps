@@ -1307,6 +1307,14 @@ categories:
       homepage_url: https://wandb.ai
       logo: wandb.png
       repo_url: https://github.com/wandb/wandb
+    - name: Brello
+      description: AI API cost attribution by end user and feature for OpenAI, Anthropic,
+        Google AI Studio and Vertex AI, comparing what each user costs with what they pay,
+        with margin alerts, weekly spend reports and abnormal-usage detection. The MIT-licensed
+        SDK records usage metadata only, never prompts.
+      homepage_url: https://brello.app
+      logo: default.png
+      repo_url: https://github.com/brello-app/sdk-typescript
 - name: Training
   subcategories:
   - name: Framework
