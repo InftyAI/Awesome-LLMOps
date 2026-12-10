@@ -982,6 +982,13 @@ categories:
       homepage_url: https://github.com/wrightops-ai/agent-ready-repo-auditor
       logo: default.png
       repo_url: https://github.com/wrightops-ai/agent-ready-repo-auditor
+    - name: AI-Driven Dev
+      description: AI-Driven Development framework that helps engineering teams go
+        from idea to draft pull request. It applies harness engineering to carry project
+        context and standardize delivery across AI coding tools in new and legacy codebases.
+      homepage_url: https://www.ai-driven-development.org
+      logo: default.png
+      repo_url: https://github.com/ai-driven-dev/framework
     - name: Aixle Flow
       description: Aixle Flow — orchestrate coding agents through durable, inspectable
         workflows.
