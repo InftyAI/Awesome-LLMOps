@@ -449,6 +449,11 @@ categories:
       homepage_url: https://docs.sglang.ai/genai-bench
       logo: genai-bench.png
       repo_url: https://github.com/sgl-project/genai-bench
+    - name: hemmingway-bench
+      description: Zero-dependency Node.js CLI and library for measuring OpenAI-compatible LLM endpoint TTFT, streaming latency, and tokens/sec (p50/p95).
+      homepage_url: https://cloud.hemmingway.io/tools/speed-test/
+      logo: default.png
+      repo_url: https://github.com/lukeckprobierts/hemmingway-bench
     - name: Inference Benchmark
       description: A model server agnostic inference benchmarking tool that can be
         used to benchmark LLMs running on differet infrastructure like GPU and TPU.
