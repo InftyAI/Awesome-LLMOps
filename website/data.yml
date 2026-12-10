@@ -435,6 +435,13 @@ categories:
       repo_url: https://github.com/microsoft/vidur
   - name: Benchmark
     items:
+    - name: Decision Model Leaderboard
+      description: 'The decision-model list to give your coding agent: which model
+        to call for each classify, route, gate, score or moderate job. Live benchmarks,
+        2,000+ projects, MCP server, Claude Code plugin.'
+      homepage_url: https://huytieu.github.io/decision-model-leaderboard/
+      logo: default.png
+      repo_url: https://github.com/huytieu/decision-model-leaderboard
     - name: Decision Models as Guardrails
       description: Can a decision model replace your guardrail? Open benchmark of
         19 systems (Jev, Clef, Strands Deciders, the Perplexity and OpenAI Decisions
