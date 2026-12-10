@@ -320,6 +320,12 @@ categories:
       homepage_url: https://portkey.ai/features/ai-gateway
       logo: portkeyai.png
       repo_url: https://github.com/Portkey-AI/gateway
+    - name: Atlas Cloud
+      description: OpenAI-compatible API gateway for LLM, image and video models; this
+        repo is its MCP server.
+      homepage_url: https://www.atlascloud.ai
+      logo: default.png
+      repo_url: https://github.com/AtlasCloudAI/mcp-server
     - name: bifrost
       description: Fastest LLM gateway (50x faster than LiteLLM) with adaptive load
         balancer, cluster mode, guardrails, 1000+ models support & <100 µs overhead
