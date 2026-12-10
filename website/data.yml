@@ -592,6 +592,12 @@ categories:
       homepage_url: https://github.com/agno-agi/agno
       logo: agno.svg
       repo_url: https://github.com/agno-agi/agno
+    - name: Astreus
+      description: Open-source AI agent framework for building autonomous systems
+        that solve real-world tasks effectively.
+      homepage_url: https://astreus.org
+      logo: default.png
+      repo_url: https://github.com/astreus-ai/astreus
     - name: autogen
       description: 'A programming framework for agentic AI 🤖 PyPi: autogen-agentchat
         Discord: https://aka.ms/autogen-discord Office Hour: https://aka.ms/autogen-officehour'
