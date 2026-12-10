@@ -305,6 +305,13 @@ categories:
       homepage_url: https://docs.konghq.com/gateway/latest/
       logo: kong.png
       repo_url: https://github.com/Kong/kong
+    - name: LLM Proxy
+      description: Self-hosted LLM API gateway (4x throughput vs LiteLLM). OpenAI,
+        Anthropic & Cohere translation, Claude Code & Codex ready, MCP hosting, budgets
+        & Vue 3 UI.
+      homepage_url: https://zwldarren.github.io/llm-proxy/
+      logo: llm-proxy.svg
+      repo_url: https://github.com/zwldarren/llm-proxy
     - name: VoidLLM
       description: Privacy-first LLM proxy and AI gateway - load balancing, multi-provider
         routing, API key management, usage tracking, rate limiting. Self-hosted. Zero
