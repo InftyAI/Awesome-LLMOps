@@ -38,6 +38,7 @@
     - [Agentic RL](#agentic-rl)
     - [Benchmark](#benchmark)
     - [Workflow](#workflow)
+- [OLEG x402 Tools](https://x402.fored.id) - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`, Official MCP Registry `io.github.foredstudio/oleg-x402-tools@2.58.0`) & pay-per-call Base USDC DNS/TLS, webhook, GitHub, JSON Schema, and A2A audit APIs ($0.02-$0.10/call).
 
 ## Inference
 
