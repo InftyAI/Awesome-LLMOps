@@ -19,6 +19,12 @@ categories:
       homepage_url: https://github.com/intel-analytics/ipex-llm
       logo: intel.png
       repo_url: https://github.com/intel-analytics/ipex-llm
+    - name: Kapitsa
+      description: Native C++ LLM inference engine for Apple silicon (Metal kernels
+        and the Neural Engine) with OpenAI- and Anthropic-compatible APIs.
+      homepage_url: https://github.com/nace-ai/kapitsa
+      logo: kapitsa.svg
+      repo_url: https://github.com/nace-ai/kapitsa
     - name: llama-box
       description: LM inference server implementation based on *.cpp.
       homepage_url: https://github.com/gpustack/llama-box
@@ -233,6 +239,14 @@ categories:
       homepage_url: https://lmcache.ai/
       logo: lmcache.png
       repo_url: https://github.com/LMCache/LMCache
+    - name: warmctl
+      description: 'GPU checkpoint/restore for vLLM: snapshot a warmed-up engine (compiled
+        kernels, CUDA graphs, weights, 1-8 GPUs) into an OCI image and restore it
+        in seconds instead of a multi-minute cold start. Scale to zero, spot GPUs,
+        Kubernetes optional.'
+      homepage_url: https://warmctl.io
+      logo: warmctl.png
+      repo_url: https://github.com/TensorRails/warmctl
   - name: AI Gateway
     items:
     - name: agentgateway
@@ -246,6 +260,13 @@ categories:
       homepage_url: https://apisix.apache.org/
       logo: apisix.png
       repo_url: https://github.com/apache/apisix
+    - name: Cognipeer Console
+      description: 'Open-source, self-hosted AI gateway and control plane: OpenAI-compatible
+        LLM routing, RAG, an MCP hub, guardrails and agent tracing for multi-tenant
+        teams.'
+      homepage_url: https://docs.cognipeer.com/console/
+      logo: default.png
+      repo_url: https://github.com/Cognipeer/console
     - name: Envoy AI Gateway
       description: Envoy AI Gateway is an open source project for using Envoy Gateway
         to handle request traffic from application clients to Generative AI services.
@@ -257,11 +278,23 @@ categories:
       homepage_url: https://gateway-api-inference-extension.sigs.k8s.io/
       logo: k8s.png
       repo_url: https://github.com/kubernetes-sigs/gateway-api-inference-extension
+    - name: Gram
+      description: Open-source AI control plane for connecting agents to MCPs with
+        role-scoped access, policy enforcement, threat detection, and observability.
+      homepage_url: https://www.speakeasy.com/product/ai-control-plane
+      logo: default.png
+      repo_url: https://github.com/speakeasy-api/gram
     - name: Higress
       description: 🤖 AI Gateway | AI Native API Gateway.
       homepage_url: https://higress.ai/en/
       logo: higress.avif
       repo_url: https://github.com/alibaba/higress
+    - name: Kaeso
+      description: Self-hosted AI gateway in Rust with OpenAI- and Anthropic-compatible
+        APIs, SSO, budgets and request logs.
+      homepage_url: https://kaeso.app
+      logo: default.png
+      repo_url: https://github.com/logicplanes/kaeso
     - name: kgateway
       description: The Cloud-Native API Gateway and AI Gateway.
       homepage_url: https://kgateway.dev/
@@ -272,6 +305,13 @@ categories:
       homepage_url: https://docs.konghq.com/gateway/latest/
       logo: kong.png
       repo_url: https://github.com/Kong/kong
+    - name: VoidLLM
+      description: Privacy-first LLM proxy and AI gateway - load balancing, multi-provider
+        routing, API key management, usage tracking, rate limiting. Self-hosted. Zero
+        knowledge of your prompts.
+      homepage_url: https://voidllm.ai
+      logo: voidllm.svg
+      repo_url: https://github.com/voidmind-io/voidllm
   - name: LLM Router
     items:
     - name: AI Gateway
@@ -287,12 +327,29 @@ categories:
       homepage_url: https://www.getmaxim.ai/bifrost
       logo: bifrost
       repo_url: https://github.com/maximhq/bifrost
+    - name: Doubleword Control Layer
+      description: The world’s fastest AI model gateway (450x less overhead than LiteLLM).
+        Unified access to LLMs across endpoints (openAI, self-hosted, etc.) behind
+        a single authentication layer - with API key generation, user management,
+        request logging, and more
+      homepage_url: https://doublewordai.github.io/control-layer/
+      logo: doubleword-control-layer
+      repo_url: https://github.com/doublewordai/control-layer
     - name: Ferro Labs AI Gateway
       description: One API for 25+ LLMs, OpenAI, Anthropic, Bedrock, Azure. Caching,
         guardrails & cost controls. Go-native LiteLLM & Kong AI Gateway alternative.
       homepage_url: https://docs.ferrolabs.ai
       logo: ferro-labs-ai-gateway.png
       repo_url: https://github.com/ferro-labs/ai-gateway
+    - name: freelm
+      description: 'Free LLM API for Python & Node.js: a free-only, lightweight LiteLLM/OpenRouter
+        alternative. One OpenAI-compatible client and local /v1 endpoint over Gemini,
+        Groq, OpenRouter, Cloudflare, NIM, Z.ai, Cohere, Requesty & Kilo, with LLM
+        fallback and key rotation. Runs Claude Code and Codex CLI on free models.
+        Works with no API keys.'
+      homepage_url: https://shahriarlabs.com/products/freelm/
+      logo: freelm.png
+      repo_url: https://github.com/shihabshahrier/freelm
     - name: Hebo AI Gateway
       description: OpenAI-compatible /chat/completions, /embeddings & /models endpoints
       homepage_url: https://hebo.ai/gateway
@@ -310,17 +367,42 @@ categories:
       homepage_url: https://ulab-uiuc.github.io/LLMRouter/
       logo: llmrouter.png
       repo_url: https://github.com/ulab-uiuc/LLMRouter
+    - name: Otari
+      description: Open-source, OpenAI-compatible LLM gateway you run yourself. One
+        endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.
+      homepage_url: https://otari.ai
+      logo: otari.svg
+      repo_url: https://github.com/mozilla-ai/otari
+    - name: Respan Gateway
+      description: One endpoint for every LLM vendor. Any SDK, any model, any tool.
+        One Rust binary.
+      homepage_url: https://github.com/respanai/respan-gateway
+      logo: respan-gateway.svg
+      repo_url: https://github.com/respanai/respan-gateway
     - name: RouteLLM
       description: A framework for serving and evaluating LLM routers - save LLM costs
         without compromising quality.
       homepage_url: https://github.com/lm-sys/routellm
       logo: lmsys.png
       repo_url: https://github.com/lm-sys/routellm
+    - name: Swobu
+      description: Local AI gateway for routing clients across providers, regions,
+        accounts, and local models.
+      homepage_url: https://swobu.com
+      logo: default.png
+      repo_url: https://github.com/swobuforge/swobu
     - name: vLLM Semantic Router
       description: Intelligent Mixture-of-Models Router for Efficient LLM Inference
       homepage_url: https://vllm-semantic-router.com/
       logo: vllm.png
       repo_url: https://github.com/vllm-project/semantic-router
+    - name: Weave Router
+      description: Open-source model router for coding agents and LLM apps. Picks
+        a model for each request across Anthropic, OpenAI and Gemini APIs, with streaming,
+        tool calls and vision; hosted or self-hosted.
+      homepage_url: https://weaveos.com/products/router
+      logo: weave-router.svg
+      repo_url: https://github.com/weave-os/router
   - name: Output
     items:
     - name: BAML
@@ -353,6 +435,14 @@ categories:
       repo_url: https://github.com/microsoft/vidur
   - name: Benchmark
     items:
+    - name: Decision Models as Guardrails
+      description: Can a decision model replace your guardrail? Open benchmark of
+        19 systems (Jev, Clef, Strands Deciders, the Perplexity and OpenAI Decisions
+        APIs, Bedrock Guardrails) on the same 9,975 checks, scored on accuracy and
+        cost.
+      homepage_url: https://dm-as-guardrails.raxitlabs.com
+      logo: default.png
+      repo_url: https://github.com/raxITlabs/decision-models-as-guardrails
     - name: genai-bench
       description: Genai-bench is a powerful benchmark tool designed for comprehensive
         token-level performance evaluation of large language model (LLM) serving systems.
@@ -371,6 +461,12 @@ categories:
       homepage_url: https://github.com/kubernetes-sigs/inference-perf
       logo: k8s.png
       repo_url: https://github.com/kubernetes-sigs/inference-perf
+    - name: multi-lora-bench
+      description: 'How many LoRA adapters can one 24 GB GPU serve? 39 Qwen3-8B adapters
+        on an A30 with vLLM: scripts, flags and raw results.'
+      homepage_url: https://github.com/gydeai/multi-lora-bench
+      logo: default.png
+      repo_url: https://github.com/gydeai/multi-lora-bench
     - name: skill-optimizer
       description: Benchmark and self-optimize SDK/CLI/MCP guidance so every agent
         model can use your tool reliably.
@@ -514,6 +610,12 @@ categories:
       homepage_url: https://www.camel-ai.org/
       logo: camel.png
       repo_url: https://github.com/camel-ai/camel
+    - name: Cognipeer Agent SDK
+      description: Lightweight, message-first TypeScript agent runtime with planning,
+        sub-agents, human-in-the-loop approvals, MCP tools and OpenTelemetry tracing.
+      homepage_url: https://docs.cognipeer.com/agent-sdk/
+      logo: default.png
+      repo_url: https://github.com/Cognipeer/agent-sdk
     - name: crewAI
       description: Framework for orchestrating role-playing, autonomous AI agents.
         By fostering collaborative intelligence, CrewAI empowers agents to work together
@@ -521,6 +623,13 @@ categories:
       homepage_url: https://www.crewai.com/
       logo: crewai.svg
       repo_url: https://github.com/crewAIInc/crewAI
+    - name: CUGA
+      description: CUGA is an open-source generalist agent harness for the enterprise,
+        supporting complex task execution on web and APIs, OpenAPI/MCP integrations,
+        composable architecture, reasoning modes, and policy-aware features.
+      homepage_url: https://cuga.dev
+      logo: cuga.png
+      repo_url: https://github.com/cuga-project/cuga-agent
     - name: fast-agent
       description: Define, Prompt and Test MCP enabled Agents and Workflows
       homepage_url: https://github.com/evalstate/fast-agent
@@ -675,6 +784,12 @@ categories:
       homepage_url: https://haystack.deepset.ai
       logo: deepset.png
       repo_url: https://github.com/deepset-ai/haystack
+    - name: Heym
+      description: Source-available, self-hosted visual platform for building, running,
+        evaluating, and observing AI workflows with agents, RAG, and MCP.
+      homepage_url: https://heym.run
+      logo: heym.svg
+      repo_url: https://github.com/heymrun/heym
     - name: Inference
       description: Turn any computer or edge device into a command center for computer
         vision projects.
@@ -694,6 +809,13 @@ categories:
       homepage_url: https://docs.llamaindex.ai/
       logo: llamaindex.svg
       repo_url: https://github.com/run-llama/llama_index
+    - name: Tale
+      description: Open-source project workspace for teams and AI agents. Assign tasks,
+        coordinate agents in persistent sandboxes, and review results together. Self-hosted
+        or managed cloud.
+      homepage_url: https://tale.dev
+      logo: default.png
+      repo_url: https://github.com/tale-project/tale
 - name: Runtime
   subcategories:
   - name: AI Terminal
@@ -703,6 +825,16 @@ categories:
       homepage_url: https://aider.chat/
       logo: aider
       repo_url: https://github.com/Aider-AI/aider
+    - name: Atomic Agent
+      description: Local-first CLI and TUI coding agent that runs open-weight models
+        entirely on your machine through a llama.cpp fork, with no account or API
+        key required. 56 built-in tools, MCP support, and a five-layer local memory
+        system. Currently a developer preview.
+      homepage_url: https://atomicagent.io
+      logo: atomic-agent.svg
+      repo_url: https://github.com/AtomicBot-ai/atomic-agent
+      tags:
+      - coding
     - name: Codex
       description: Lightweight coding agent that runs in your terminal.
       homepage_url: https://github.com/openai/codex
@@ -726,6 +858,12 @@ categories:
       homepage_url: https://opencode.ai/
       logo: opencode
       repo_url: https://github.com/sst/opencode
+    - name: Open Max
+      description: A high-performance, self-extensible terminal coding agent harness
+        in Rust, optimized for prompt caching.
+      homepage_url: https://useopenmax.dev
+      logo: open-max.svg
+      repo_url: https://github.com/Max17190/open-max
     - name: Stakpak
       description: DevOps agent that won't accidentally tweet your AWS credentials
         🦀
@@ -734,12 +872,32 @@ categories:
       repo_url: https://github.com/stakpak/agent
   - name: AI Agent
     items:
+    - name: 5dive
+      description: Self-hosted AI team. Claude Code, Codex and other CLI agents run
+        as Linux services, share tasks and check each other's work.
+      homepage_url: https://5dive.ai
+      logo: 5dive.png
+      repo_url: https://github.com/5dive-ai/5dive
+    - name: Agent QA
+      description: Open-source self-improving QA agent for software teams. A test
+        harness with memory. Write tests in natural language for web and mobile. agent-qa
+        learns from every run, adapts to UI changes, and catches regressions before
+        you ship.
+      homepage_url: https://vostride.com/docs/agent-qa
+      logo: agent-qa.svg
+      repo_url: https://github.com/vostride/agent-qa
     - name: goose
       description: an open source, extensible AI agent that goes beyond code suggestions
         - install, execute, edit, and test with any LLM
       homepage_url: https://block.github.io/goose/
       logo: goose
       repo_url: https://github.com/block/goose
+    - name: Kwant
+      description: Self-hosted team of AI agents in one Rust binary with @mention
+        handoffs, scheduled routines, approval prompts, and spaces.
+      homepage_url: https://kwant.si
+      logo: kwant.svg
+      repo_url: https://github.com/alexsergivan/kwant
     - name: Magentic-UI
       description: A research prototype of a human-centered web agent
       homepage_url: https://www.microsoft.com/en-us/research/blog/magentic-ui-an-experimental-human-centered-web-agent/
@@ -751,6 +909,13 @@ categories:
       homepage_url: https://openmanus.github.io/
       logo: openmanus.png
       repo_url: https://github.com/mannaandpoem/OpenManus
+    - name: Tholos
+      description: Local AI assistants that run on a schedule and share tables, notes
+        and a task board, with rules that allow, ask about or deny each action. Works
+        with llama.cpp, Ollama and OpenAI-compatible servers.
+      homepage_url: https://tholos.mertkayacs.com
+      logo: tholos.svg
+      repo_url: https://github.com/mertkayacs/tholos
     - name: Tongyi Deep Research
       description: Tongyi DeepResearch, the Leading Open-source DeepResearch Agent
       homepage_url: https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/
@@ -770,6 +935,21 @@ categories:
       homepage_url: https://swe.langchain.com/
       logo: langchain.svg
       repo_url: https://github.com/langchain-ai/open-swe
+    - name: Orbi
+      description: 'Open-source (AGPL-3.0), self-hostable coding agent for GitHub:
+        label an Issue ai-ready and it implements the change, runs tests, opens a
+        PR, and merges once a separate AI review and CI pass.'
+      homepage_url: https://orbi.build/?ref=dir-awesome-llmops
+      logo: orbi.png
+      repo_url: https://github.com/orbi-build/orbi
+    - name: Sno Station
+      description: 'When Claude Code hits its usage limit, Codex picks the task up
+        from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes
+        Agent and OpenClaw on one squad: they hand work to each other and review each
+        other''s code. Open source, runs on your computer.'
+      homepage_url: https://sno.ai
+      logo: default.png
+      repo_url: https://github.com/sno-ai/sno-station
     - name: SWE-agent
       description: 'SWE-agent takes a GitHub issue and tries to automatically fix
         it, using your LM of choice. It can also be employed for offensive cybersecurity
@@ -796,6 +976,18 @@ categories:
       repo_url: https://github.com/EvoAgentX/EvoAgentX
   - name: Tool
     items:
+    - name: Agent-Ready Repository Auditor
+      description: Free GitHub Action that scores public repositories for Codex, Claude
+        Code, Copilot, and Cursor readiness—without cloning or executing code.
+      homepage_url: https://github.com/wrightops-ai/agent-ready-repo-auditor
+      logo: default.png
+      repo_url: https://github.com/wrightops-ai/agent-ready-repo-auditor
+    - name: Aixle Flow
+      description: Aixle Flow — orchestrate coding agents through durable, inspectable
+        workflows.
+      homepage_url: https://aixle.com/labs/flow
+      logo: aixle-flow.png
+      repo_url: https://github.com/AixleHQ/flow
     - name: Beads
       description: Beads - A memory upgrade for your coding agent
       homepage_url: https://github.com/steveyegge/beads
@@ -806,6 +998,13 @@ categories:
       homepage_url: https://browser-use.com
       logo: browser-use.svg
       repo_url: https://github.com/browser-use/browser-use
+    - name: CloudGPU MCP
+      description: MCP server for quoting, renting and shutting down pay-as-you-go
+        cloud GPUs with source-specific billing, running bounded jobs, and listing
+        models on an OpenAI-compatible API.
+      homepage_url: https://cloudgpu.app/docs/mcp
+      logo: default.png
+      repo_url: https://github.com/cloudgpu-app/cloudgpu-mcp
     - name: Graphiti
       description: Build real-time knowledge graphs for AI agents.
       homepage_url: https://help.getzep.com/graphiti
@@ -827,6 +1026,30 @@ categories:
       homepage_url: https://sidclaw.com
       logo: sidclaw.png
       repo_url: https://github.com/sidclawhq/platform
+    - name: Switch
+      description: Self-hosted server and desktop console that run coding agents such
+        as Claude Code, Codex, Cursor and OpenCode as members of Slack, Microsoft
+        Teams, Discord, Telegram and Mattermost channels, where people and agents
+        share one room.
+      homepage_url: https://www.switchagents.ai
+      logo: default.png
+      repo_url: https://github.com/sandbox-quantum/switch
+    - name: Traigent
+      description: 'Use Claude Code or Codex to auto-tune and optimize AI agents:
+        build LLM evals, then tune prompts, model selection and retrieval settings
+        for accuracy, cost and latency. Every trial is scored and kept as evidence.
+        Open-source Python SDK for LLM evaluation and agent optimization, with a local
+        MCP server.'
+      homepage_url: https://traigent.ai
+      logo: default.png
+      repo_url: https://github.com/Traigent/Traigent
+    - name: Vulnify MCP
+      description: 'MCP server for Vulnify: MCP clients such as Claude and Cursor
+        check an agent action and get ALLOW, REVIEW or BLOCK. Hosted at mcp.vulnify.io
+        with OAuth, or run locally over stdio.'
+      homepage_url: https://docs.vulnify.io
+      logo: vulnify-mcp.png
+      repo_url: https://github.com/vulnify/vulnify-mcp
     - name: WritBase
       description: MCP-native task management for AI agent fleets
       homepage_url: https://github.com/Writbase/writbase
@@ -897,6 +1120,14 @@ categories:
       homepage_url: https://nextchat.club/
       logo: nextchat.png
       repo_url: https://github.com/ChatGPTNextWeb/NextChat
+    - name: Off Grid AI Desktop
+      description: Your private, on-device personal AI assistant for macOS, Windows
+        and Linux. Chat, create, search files, and connect tools with local models.
+        Includes an OpenAI-compatible API. Opt-in Pro sees, remembers, reflects, and
+        acts with your approval, for one payment. No cloud or account.
+      homepage_url: https://getoffgridai.co
+      logo: off-grid-ai-desktop.png
+      repo_url: https://github.com/off-grid-ai/OGAD
     - name: opcode
       description: A powerful GUI app and Toolkit for Claude Code - Create custom
         agents, manage interactive Claude Code sessions, run secure background agents,
@@ -922,6 +1153,12 @@ categories:
       homepage_url: https://www.trychroma.com/
       logo: chroma.png
       repo_url: https://github.com/chroma-core/chroma
+    - name: ClickHouse Loom
+      description: Data plane for AI agents with shared memory, document search and
+        code intelligence. Plugins for Claude Code and Codex, an MCP server and SDKs.
+      homepage_url: https://github.com/ClickHouse/loom/blob/main/docs/index.md
+      logo: clickhouse-loom.png
+      repo_url: https://github.com/ClickHouse/loom
     - name: Deeplake
       description: Database for AI. Store Vectors, Images, Texts, Videos, etc. Use
         with LLMs/LangChain. Store, query, version, & visualize any AI data. Stream
@@ -953,8 +1190,27 @@ categories:
       homepage_url: https://weaviate.io/developers/weaviate/
       logo: weaviate.png
       repo_url: https://github.com/weaviate/weaviate
+    - name: ZizkaDB
+      description: Audit trail database for AI agents. Tamper-evident, checksum-backed
+        decision logs with session replay and time-travel debugging to support EU
+        AI Act Article 12 record-keeping. Drift detection, MCP, Python & TypeScript
+        SDKs. Self-host or cloud.
+      homepage_url: https://db.zizka.ai
+      logo: zizkadb.png
+      repo_url: https://github.com/ZIZKA-AI-SL/ZizkaDB
   - name: Sandbox
     items:
+    - name: BoxLite
+      description: The micro-VM for AI agents — light enough to embed on your laptop,
+        elastic enough to power an agentic cloud.
+      homepage_url: https://boxlite.ai
+      logo: boxlite.png
+      repo_url: https://github.com/boxlite-ai/boxlite
+    - name: CubeSandbox
+      description: Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
+      homepage_url: https://cubesandbox.com
+      logo: cubesandbox.png
+      repo_url: https://github.com/TencentCloud/CubeSandbox
     - name: Daytona
       description: Daytona is a Secure and Elastic Infrastructure for Running AI-Generated
         Code.
@@ -966,13 +1222,85 @@ categories:
       homepage_url: https://e2b.dev/docs
       logo: e2b.png
       repo_url: https://github.com/e2b-dev/E2B
+    - name: Lizard Sandboxes
+      description: 'Lizard SDK for TypeScript and Python. Boot Lizard Sandboxes, Firecracker
+        microVMs for AI agents, then run commands, read and write files, open HTTPS
+        ports, pause, resume and snapshot. Docs: https://lizard.build/docs/sandboxes'
+      homepage_url: https://lizard.build/sandboxes
+      logo: lizard.svg
+      repo_url: https://github.com/lizard-build/lizard-sdk
+    - name: microsandbox
+      description: Easy, fast, programmable and local-first microVM runtime and library.
+      homepage_url: https://docs.microsandbox.dev
+      logo: microsandbox.png
+      repo_url: https://github.com/superradcompany/microsandbox
+    - name: MXC
+      description: Policy-driven, layered isolation and containment.
+      homepage_url: https://github.com/microsoft/mxc
+      logo: mxc.png
+      repo_url: https://github.com/microsoft/mxc
+    - name: OpenSandbox
+      description: Secure, Fast, and Extensible Sandbox runtime for AI agents.
+      homepage_url: https://open-sandbox.ai
+      logo: opensandbox.png
+      repo_url: https://github.com/opensandbox-group/OpenSandbox
+    - name: SPACE
+      description: 'Sandboxed Platform for Agentic Code Execution: pluggable-runtime
+        sandboxes for running agent and user code in isolation.'
+      homepage_url: https://github.com/perplexityai/SPACE
+      logo: space.png
+      repo_url: https://github.com/perplexityai/SPACE
   - name: Observation
     items:
+    - name: ClawMetry
+      description: Self-hosted observability for coding agents. Reads the session
+        logs runtimes already write on disk, so there is no SDK and nothing in the
+        request path.
+      homepage_url: https://clawmetry.com
+      logo: clawmetry.svg
+      repo_url: https://github.com/vivekchand/clawmetry
+    - name: Failproof
+      description: Observability and enforcement for AI agent harnesses. Capture every
+        run and runtime reliability with policy enforcement.  40 built-in policies,
+        a local dashboard, no account required with a generous free cloud plan
+      homepage_url: https://befailproof.ai
+      logo: default.png
+      repo_url: https://github.com/FailproofAI/failproofai
+    - name: Latitude
+      description: Latitude is the open-source ai monitoring platform.
+      homepage_url: https://latitude.so
+      logo: default.png
+      repo_url: https://github.com/latitude-dev/latitude-llm
+    - name: Observatory
+      description: Open-source TypeScript and Python SDKs for instrumenting AI agents
+        and analyzing production runs, traces, sessions, feedback, and recurring patterns.
+      homepage_url: https://www.thecontextcompany.com
+      logo: default.png
+      repo_url: https://github.com/The-Context-Company/observatory
     - name: OpenLLMetry
       description: Open-source observability for your LLM application, based on OpenTelemetry.
       homepage_url: https://www.traceloop.com/openllmetry
       logo: openllmetry.png
       repo_url: https://github.com/traceloop/openllmetry
+    - name: Rius
+      description: OpenTelemetry-native agent observability by GlassFlow. Traces every
+        LLM call, tool call and agent step, with cost per call, alerts, and Claude
+        Code session tracing (Codex and Cursor in beta).
+      homepage_url: https://www.glassflow.ai/rius
+      logo: default.png
+      repo_url: https://github.com/glassflow/rius-sdk-python
+    - name: Tracekit
+      description: 'Tamper-evident tracing, policy gates and cross-checks for AI agents:
+        see what the agent did, and why.'
+      homepage_url: https://cygnuxlabs.com/tracekit
+      logo: default.png
+      repo_url: https://github.com/Cygnux-Labs/Tracekit
+    - name: traceroot
+      description: 'traceroot: the open-source platform that continuously improves
+        your ai agents.'
+      homepage_url: https://traceroot.ai
+      logo: traceroot.png
+      repo_url: https://github.com/traceroot-ai/traceroot
     - name: wandb
       description: The AI developer platform. Use Weights & Biases to train and fine-tune
         models, and manage models from experimentation to production.
