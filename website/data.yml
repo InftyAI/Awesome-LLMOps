@@ -803,6 +803,12 @@ categories:
       homepage_url: https://python.langchain.com/
       logo: langchain.svg
       repo_url: https://github.com/langchain-ai/langchain
+    - name: LayerSmith
+      description: Build container images with purpose. Self-hosted OCI image builder
+        with a web UI, plus a terminal client (TUI and CLI) for jumphosts and scripts.
+      homepage_url: https://github.com/r0lfi/layersmith
+      logo: layersmith.png
+      repo_url: https://github.com/r0lfi/layersmith
     - name: LlamaIndex
       description: The leading framework for building LLM-powered agents over your
         data.
