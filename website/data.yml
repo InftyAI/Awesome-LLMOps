@@ -467,6 +467,13 @@ categories:
       homepage_url: https://github.com/gydeai/multi-lora-bench
       logo: default.png
       repo_url: https://github.com/gydeai/multi-lora-bench
+    - name: pairbench
+      description: 'Benchmark performance optimizations with statistics you can trust:
+        paired, alternating runs with a measured noise floor and exact p-values. Compare
+        container images, Python versions or inference servers on your own machine.'
+      homepage_url: https://eugo.io/docs/pairbench/latest/
+      logo: default.png
+      repo_url: https://github.com/eugo-inc/pairbench
     - name: skill-optimizer
       description: Benchmark and self-optimize SDK/CLI/MCP guidance so every agent
         model can use your tool reliably.
