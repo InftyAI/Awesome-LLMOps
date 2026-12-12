@@ -1043,6 +1043,20 @@ categories:
       homepage_url: https://traigent.ai
       logo: default.png
       repo_url: https://github.com/Traigent/Traigent
+    - name: Trustabl Agent Reliability Analyzer
+      description: Deterministic, fully local scanner for AI agent and MCP server
+        code that finds reliability and security misconfigurations, then applies
+        suggested fixes as targeted edits.
+      homepage_url: https://github.com/trustabl/agent-reliability-analyzer
+      logo: default.png
+      repo_url: https://github.com/trustabl/agent-reliability-analyzer
+    - name: Trustabl Probe
+      description: Runs an agent tool in an isolated OpenShell or Docker sandbox,
+        records the network destinations it actually reaches, and drafts a least-privilege
+        OpenShell network policy from that evidence.
+      homepage_url: https://github.com/trustabl/agent-network-access-probe
+      logo: default.png
+      repo_url: https://github.com/trustabl/agent-network-access-probe
     - name: Vulnify MCP
       description: 'MCP server for Vulnify: MCP clients such as Claude and Cursor
         check an agent action and get ALLOW, REVIEW or BLOCK. Hosted at mcp.vulnify.io
