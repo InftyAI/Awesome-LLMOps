@@ -1238,6 +1238,12 @@ categories:
       homepage_url: https://latitude.so
       logo: default.png
       repo_url: https://github.com/latitude-dev/latitude-llm
+    - name: llmtap
+      description: Local proxy for comparing LLM requests, diagnosing prompt cache
+        misses, and tracking token usage and cost in a local dashboard.
+      homepage_url: https://github.com/AshishAgrawal101/llmtap
+      logo: llmtap.svg
+      repo_url: https://github.com/AshishAgrawal101/llmtap
     - name: Observatory
       description: Open-source TypeScript and Python SDKs for instrumenting AI agents
         and analyzing production runs, traces, sessions, feedback, and recurring patterns.
