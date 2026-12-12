@@ -1010,6 +1010,12 @@ categories:
       homepage_url: https://help.getzep.com/graphiti
       logo: graphiti.png
       repo_url: https://github.com/getzep/graphiti
+    - name: Kunavo MCP
+      description: 'MCP server for Kunavo, an AI API gateway: models with live prices,
+        chat, image, video and music generation, usage.'
+      homepage_url: https://kunavo.com
+      logo: default.png
+      repo_url: https://github.com/cooldk/kunavo-mcp
     - name: Mem0
       description: The memory layer for AI agents.
       homepage_url: https://mem0.ai/research
