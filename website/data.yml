@@ -1271,6 +1271,13 @@ categories:
       homepage_url: https://latitude.so
       logo: default.png
       repo_url: https://github.com/latitude-dev/latitude-llm
+    - name: NeoMundi
+      description: 'Independent verification of NeoMundi AI runtime evidence for audit
+        and compliance work: archive verifier, specification and conformance corpus.
+        Establishes the integrity of a record, never the truth of an AI answer.'
+      homepage_url: https://neomundi.io/
+      logo: default.png
+      repo_url: https://github.com/neomundi-io/neomundi-evidence-gateway
     - name: Observatory
       description: Open-source TypeScript and Python SDKs for instrumenting AI agents
         and analyzing production runs, traces, sessions, feedback, and recurring patterns.
