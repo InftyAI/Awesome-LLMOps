@@ -1259,6 +1259,12 @@ categories:
       homepage_url: https://clawmetry.com
       logo: clawmetry.svg
       repo_url: https://github.com/vivekchand/clawmetry
+    - name: ctxflow
+      description: 'Open-source OpenTelemetry SDKs for AI agent context observability:
+        Python, Node.js, PHP.'
+      homepage_url: https://ctxflow.sh
+      logo: ctxflow.png
+      repo_url: https://github.com/ctxflow-sh/ctxflow-edge
     - name: Failproof
       description: Observability and enforcement for AI agent harnesses. Capture every
         run and runtime reliability with policy enforcement.  40 built-in policies,
