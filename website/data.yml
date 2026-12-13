@@ -1289,6 +1289,12 @@ categories:
       homepage_url: https://www.glassflow.ai/rius
       logo: default.png
       repo_url: https://github.com/glassflow/rius-sdk-python
+    - name: Tokentank
+      description: AI spend and credits, always on top. A Windows widget for Claude,
+        OpenAI, Grok, OpenRouter and 5 more.
+      homepage_url: https://github.com/ishboogoo/tokentank
+      logo: tokentank-logo-256.png
+      repo_url: https://github.com/ishboogoo/tokentank
     - name: Tracekit
       description: 'Tamper-evident tracing, policy gates and cross-checks for AI agents:
         see what the agent did, and why.'
