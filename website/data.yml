@@ -435,6 +435,12 @@ categories:
       repo_url: https://github.com/microsoft/vidur
   - name: Benchmark
     items:
+    - name: AgentClash
+      description: Open-source agent eval platform for real-world tasks, comparisons,
+        and regressions.
+      homepage_url: https://www.agentclash.dev
+      logo: agentclash.png
+      repo_url: https://github.com/agentclash/agentclash
     - name: Decision Models as Guardrails
       description: Can a decision model replace your guardrail? Open benchmark of
         19 systems (Jev, Clef, Strands Deciders, the Perplexity and OpenAI Decisions
