@@ -316,7 +316,7 @@ categories:
     - name: Atlas Cloud
       description: OpenAI-compatible API gateway for LLM, image and video models; this
         repo is its MCP server.
-      homepage_url: https://www.atlascloud.ai
+      homepage_url: https://www.atlascloud.ai?utm_source=github&utm_medium=link&utm_campaign=Awesome-LLMOps
       logo: default.png
       repo_url: https://github.com/AtlasCloudAI/mcp-server
     - name: bifrost
