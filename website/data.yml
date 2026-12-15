@@ -939,6 +939,13 @@ categories:
       homepage_url: https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/
       logo: tongyi-deep-research
       repo_url: https://github.com/Alibaba-NLP/DeepResearch
+    - name: TulipFarm
+      description: Open-source, self-hostable workspace where AI agents run business
+        operations with shared tables, files, knowledge and durable workflows, proposing
+        changes that people approve.
+      homepage_url: https://tulipfarm.ai
+      logo: tulipfarm.svg
+      repo_url: https://github.com/TulipFarm/tulipfarm
   - name: Code Agent
     items:
     - name: Continue
