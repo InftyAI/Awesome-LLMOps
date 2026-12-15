@@ -1270,6 +1270,13 @@ categories:
       repo_url: https://github.com/perplexityai/SPACE
   - name: Observation
     items:
+    - name: AgentTrace Core
+      description: Validate complete OTLP JSON agent traces from JSONL and print span
+        summaries and wall-clock timelines in the terminal. Python standard library
+        only, no network calls.
+      homepage_url: https://github.com/rxlee123/agent-trace-core
+      logo: default.png
+      repo_url: https://github.com/rxlee123/agent-trace-core
     - name: ClawMetry
       description: Self-hosted observability for coding agents. Reads the session
         logs runtimes already write on disk, so there is no SDK and nothing in the
