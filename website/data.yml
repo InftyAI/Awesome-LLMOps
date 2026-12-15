@@ -1271,6 +1271,14 @@ categories:
       homepage_url: https://github.com/perplexityai/SPACE
       logo: space.png
       repo_url: https://github.com/perplexityai/SPACE
+    - name: TestMu Embody
+      description: 'TestMu Embody: give your AI agent its own machine. Real iPhones
+        and Android phones, Android emulators, Macs with the iOS Simulator, Linux
+        desktops and cloud browsers (Chrome over CDP), through one hosted MCP server.
+        Docs, agent skills and the issue tracker.'
+      homepage_url: https://www.testmuai.com/embody/
+      logo: default.png
+      repo_url: https://github.com/LambdaTest/embody
   - name: Observation
     items:
     - name: ClawMetry
