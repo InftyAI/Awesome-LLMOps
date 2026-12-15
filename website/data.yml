@@ -736,6 +736,11 @@ categories:
       repo_url: https://github.com/skydiscover-ai/skydiscover#-benchmark-performance
   - name: RAG
     items:
+    - name: CocoIndex
+      description: Incremental engine for long horizon agents 🌟 Star if you like it!
+      homepage_url: https://cocoindex.io
+      logo: cocoindex.png
+      repo_url: https://github.com/cocoindex-io/cocoindex
     - name: graphrag
       description: A modular graph-based Retrieval-Augmented Generation (RAG) system.
       homepage_url: https://microsoft.github.io/graphrag/
