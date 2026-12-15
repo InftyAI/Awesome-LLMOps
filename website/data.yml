@@ -1044,6 +1044,12 @@ categories:
       homepage_url: https://sidclaw.com
       logo: sidclaw.png
       repo_url: https://github.com/sidclawhq/platform
+    - name: Straitly MCP
+      description: Official MCP server for Straitly — live LLM catalog search, pricing,
+        and completions over one OpenAI-compatible gateway
+      homepage_url: https://straitly.ai/docs/quickstart
+      logo: straitly-mcp.png
+      repo_url: https://github.com/Straitly-ai/straitly-mcp
     - name: Switch
       description: Self-hosted server and desktop console that run coding agents such
         as Claude Code, Codex, Cursor and OpenCode as members of Slack, Microsoft
