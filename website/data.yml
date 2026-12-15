@@ -305,6 +305,12 @@ categories:
       homepage_url: https://docs.konghq.com/gateway/latest/
       logo: kong.png
       repo_url: https://github.com/Kong/kong
+    - name: Noveum AI Gateway
+      description: Built for demanding AI workflows, this gateway offers low-latency,
+        provider-agnostic access, ensuring your AI applications run smoothly and quickly.
+      homepage_url: https://noveum.ai
+      logo: default.png
+      repo_url: https://github.com/Noveum/ai-gateway
     - name: VoidLLM
       description: Privacy-first LLM proxy and AI gateway - load balancing, multi-provider
         routing, API key management, usage tracking, rate limiting. Self-hosted. Zero
