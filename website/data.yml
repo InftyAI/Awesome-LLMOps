@@ -1172,8 +1172,11 @@ categories:
       logo: chroma.png
       repo_url: https://github.com/chroma-core/chroma
     - name: ClickHouse Loom
-      description: Data plane for AI agents with shared memory, document search and
-        code intelligence. Plugins for Claude Code and Codex, an MCP server and SDKs.
+      description: Memory for coding agents, linked to your code. Agents save and
+        recall lessons and facts across sessions, and a lesson that names a function
+        is flagged when that code changes. Self-hosted on ClickHouse, with a code
+        index, document search, an MCP server, SDKs and plugins for Claude Code and
+        Codex.
       homepage_url: https://github.com/ClickHouse/loom/blob/main/docs/index.md
       logo: clickhouse-loom.png
       repo_url: https://github.com/ClickHouse/loom
