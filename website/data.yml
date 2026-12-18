@@ -670,6 +670,14 @@ categories:
       homepage_url: https://langchain-ai.github.io/langgraph/
       logo: langgraph.png
       repo_url: https://github.com/langchain-ai/langgraph
+    - name: LoopZero
+      description: 'Open-source TypeScript framework for building agent products:
+        your own coding agent, an assistant on the chat platforms people already use,
+        or a web product with an agent inside. Ships two finished products, LoopCode
+        and LoopClaw. Apache-2.0.'
+      homepage_url: https://www.getloopscale.com/loopzero/
+      logo: default.png
+      repo_url: https://github.com/getloopscale/loopzero
     - name: MetaGPT
       description: MetaGPT is the first multi-agent framework for natural language
         programming.
