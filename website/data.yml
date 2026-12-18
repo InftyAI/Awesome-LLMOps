@@ -305,6 +305,11 @@ categories:
       homepage_url: https://docs.konghq.com/gateway/latest/
       logo: kong.png
       repo_url: https://github.com/Kong/kong
+    - name: Manifest
+      description: Open Source LLM Gateway 🦚
+      homepage_url: https://manifest.build
+      logo: manifest.png
+      repo_url: https://github.com/mnfst/llm-gateway
     - name: Noveum AI Gateway
       description: Built for demanding AI workflows, this gateway offers low-latency,
         provider-agnostic access, ensuring your AI applications run smoothly and quickly.
