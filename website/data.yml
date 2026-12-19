@@ -254,6 +254,13 @@ categories:
       homepage_url: https://agentgateway.dev
       logo: agentgateway.svg
       repo_url: https://github.com/agentgateway/agentgateway
+    - name: AI Panel
+      description: MIT-licensed self-hosted AI API gateway (Go/Kratos + React) with
+        an OpenAI-compatible multi-provider relay, per-token billing, user quotas,
+        failover and usage analytics.
+      homepage_url: https://ai.dtok.io
+      logo: ai-panel.svg
+      repo_url: https://github.com/ai-dashboad/ai-panel
     - name: APISIX
       description: The Cloud-Native API Gateway and AI Gateway with extensive plugin
         system and AI capabilities.

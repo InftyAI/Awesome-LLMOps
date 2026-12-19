@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="AI Panel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.55" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="46" fill="url(#bg)"/>
+  <g stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.95">
+    <path d="M50 100 H98"/>
+    <path d="M98 100 C124 100 122 62 150 62"/>
+    <path d="M98 100 C124 100 122 138 150 138"/>
+  </g>
+  <circle cx="50" cy="100" r="13" fill="#fff"/>
+  <circle cx="100" cy="100" r="19" fill="#fff"/>
+  <circle cx="152" cy="62" r="13" fill="#fff"/>
+  <circle cx="152" cy="138" r="13" fill="#fff"/>
+</svg>
