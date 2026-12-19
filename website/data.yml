@@ -1028,6 +1028,13 @@ categories:
       homepage_url: https://cloudgpu.app/docs/mcp
       logo: default.png
       repo_url: https://github.com/cloudgpu-app/cloudgpu-mcp
+    - name: CostLint
+      description: Static linter that finds code patterns that inflate LLM API bills
+        (missing output limits, broken prompt caches, top-tier models for simple tasks)
+        in Python, before merge.
+      homepage_url: https://pypi.org/project/costlint/
+      logo: default.png
+      repo_url: https://github.com/Appemout/costLint
     - name: Graphiti
       description: Build real-time knowledge graphs for AI agents.
       homepage_url: https://help.getzep.com/graphiti
