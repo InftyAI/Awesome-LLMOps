@@ -921,6 +921,11 @@ categories:
       homepage_url: https://kwant.si
       logo: kwant.svg
       repo_url: https://github.com/alexsergivan/kwant
+    - name: LoopGTM
+      description: A marketing team made of agents, built with LoopZero
+      homepage_url: https://www.getloopscale.com/loopgtm/
+      logo: default.png
+      repo_url: https://github.com/getloopscale/loopgtm
     - name: Magentic-UI
       description: A research prototype of a human-centered web agent
       homepage_url: https://www.microsoft.com/en-us/research/blog/magentic-ui-an-experimental-human-centered-web-agent/
