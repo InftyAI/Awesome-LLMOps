@@ -1394,6 +1394,12 @@ categories:
       homepage_url: https://github.com/young-geng/EasyLM
       logo: default.png
       repo_url: https://github.com/young-geng/EasyLM
+    - name: Gridline recipes
+      description: Turn the work you do most into a small model you own that continuously
+        improves.
+      homepage_url: https://gridlinegpu.com
+      logo: default.png
+      repo_url: https://github.com/GridlineGPU/recipes
     - name: LLaMa-Factory
       description: Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024).
       homepage_url: https://huggingface.co/papers/2403.13372
