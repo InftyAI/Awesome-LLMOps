@@ -782,6 +782,13 @@ categories:
       homepage_url: https://ragflow.io/
       logo: ragflow.png
       repo_url: https://github.com/infiniflow/ragflow
+    - name: ChronoWeave
+      description: Zero-core-dependency Python vector index for RAG and agent memory
+        combining semantic similarity, exponential temporal recency, source-group-capped
+        reliability, and corroboration with JSONL WAL persistence and stdio MCP server.
+      homepage_url: https://github.com/antofallea/ChronoWeave
+      logo: default.png
+      repo_url: https://github.com/antofallea/ChronoWeave
   - name: Workflow
     items:
     - name: Dify
