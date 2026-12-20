@@ -414,6 +414,13 @@ categories:
       homepage_url: https://weaveos.com/products/router
       logo: weave-router.svg
       repo_url: https://github.com/weave-os/router
+    - name: NEXUS AI
+      description: Self-hosted Python/FastAPI AI gateway with constrained Rust/Python
+        model and context routing, /v1/plan preflight estimates, ChronoWeave evidence
+        memory, and MCP/gRPC adapters.
+      homepage_url: https://github.com/antofallea/nexus-ai
+      logo: default.png
+      repo_url: https://github.com/antofallea/nexus-ai
   - name: Output
     items:
     - name: BAML
