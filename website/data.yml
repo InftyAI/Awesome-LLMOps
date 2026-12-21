@@ -508,6 +508,12 @@ categories:
       homepage_url: https://deepeval.com/
       logo: deepeval
       repo_url: https://github.com/confident-ai/deepeval
+    - name: evalctl
+      description: Local-first eval harness for agents that scores workspace effects,
+        command logs, and artifacts, not just prompt text.
+      homepage_url: https://evalctl.dev
+      logo: default.png
+      repo_url: https://github.com/evalctl/evalctl
     - name: Evidently
       description: Evidently is ​​an open-source ML and LLM observability framework.
         Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular
