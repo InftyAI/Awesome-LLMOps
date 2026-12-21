@@ -1226,6 +1226,12 @@ categories:
       repo_url: https://github.com/ZIZKA-AI-SL/ZizkaDB
   - name: Sandbox
     items:
+    - name: BlinkVM
+      description: GitHub Actions runners at 67% less per minute than GitHub-hosted.
+        E2B-compatible Firecracker sandboxes for AI agents, billed per second.
+      homepage_url: https://blinkvm.dev
+      logo: blinkvm.png
+      repo_url: https://github.com/blink-new/blinkvm
     - name: BoxLite
       description: The micro-VM for AI agents — light enough to embed on your laptop,
         elastic enough to power an agentic cloud.
