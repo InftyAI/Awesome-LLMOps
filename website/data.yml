@@ -384,6 +384,12 @@ categories:
       homepage_url: https://otari.ai
       logo: otari.svg
       repo_url: https://github.com/mozilla-ai/otari
+    - name: PaceHelm
+      description: Cache-safe session lifecycle control plane & adaptive compute harness
+        for stateful AI agents
+      homepage_url: https://www.npmjs.com/package/@pacehelm/core
+      logo: pacehelm.svg
+      repo_url: https://github.com/vincent-lxc/pacehelm
     - name: Respan Gateway
       description: One endpoint for every LLM vendor. Any SDK, any model, any tool.
         One Rust binary.
