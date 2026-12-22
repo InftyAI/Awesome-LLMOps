@@ -1021,6 +1021,12 @@ categories:
       homepage_url: https://browser-use.com
       logo: browser-use.svg
       repo_url: https://github.com/browser-use/browser-use
+    - name: Claude Limit Saver
+      description: Make your Claude usage limit last longer — compress prompts, estimate
+        tokens, summarize long chats. Rust CLI, zero dependencies 🖤
+      homepage_url: https://github.com/aaqilmohamedkt/claude-limit-saver
+      logo: default.png
+      repo_url: https://github.com/aaqilmohamedkt/claude-limit-saver
     - name: CloudGPU MCP
       description: MCP server for quoting, renting and shutting down pay-as-you-go
         cloud GPUs with source-specific billing, running bounded jobs, and listing
