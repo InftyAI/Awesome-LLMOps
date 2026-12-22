@@ -508,6 +508,13 @@ categories:
       homepage_url: https://deepeval.com/
       logo: deepeval
       repo_url: https://github.com/confident-ai/deepeval
+    - name: Evalkeeper
+      description: 'An open-source eval harness for TypeScript apps: test each AI
+        feature against answers people confirm, compare models on accuracy, cost,
+        and speed, and choose the live model on evidence.'
+      homepage_url: https://seanhudson.github.io/evalkeeper/
+      logo: default.png
+      repo_url: https://github.com/seanhudson/evalkeeper
     - name: Evidently
       description: Evidently is ​​an open-source ML and LLM observability framework.
         Evaluate, test, and monitor any AI-powered system or data pipeline. From tabular
