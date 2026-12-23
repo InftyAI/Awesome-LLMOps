@@ -432,6 +432,13 @@ categories:
       homepage_url: https://dottxt-ai.github.io/outlines/
       logo: outlines.png
       repo_url: https://github.com/dottxt-ai/outlines
+    - name: QWED
+      description: Checks AI-generated SQL, Python, math and logic with parsers and
+        solvers, and agent shell commands and file paths with fixed rules, before
+        they are used. Returns a decision for the application to enforce.
+      homepage_url: https://qwedai.tech
+      logo: qwed.svg
+      repo_url: https://github.com/QWED-AI/qwed-verification
     - name: XGrammar
       description: Fast, Flexible and Portable Structured Generation
       homepage_url: https://xgrammar.mlc.ai/docs/
