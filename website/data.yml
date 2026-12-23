@@ -1057,6 +1057,14 @@ categories:
       homepage_url: https://www.switchagents.ai
       logo: default.png
       repo_url: https://github.com/sandbox-quantum/switch
+    - name: Taskade MCP
+      description: Official Taskade MCP server. AI agents read and change the projects,
+        tasks, AI agents, automations and Taskade Genesis apps of a workspace. Hosted
+        at https://www.taskade.com/mcp with OAuth sign-in, or through a local stdio
+        package.
+      homepage_url: https://www.taskade.com/mcp
+      logo: taskade.png
+      repo_url: https://github.com/taskade/mcp
     - name: Traigent
       description: 'Use Claude Code or Codex to auto-tune and optimize AI agents:
         build LLM evals, then tune prompts, model selection and retrieval settings
