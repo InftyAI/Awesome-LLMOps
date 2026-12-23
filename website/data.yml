@@ -1209,6 +1209,15 @@ categories:
       homepage_url: https://milvus.io
       logo: milvus.png
       repo_url: https://github.com/milvus-io/milvus
+    - name: Mirabase
+      description: Open-source context system for AI agents that stores versioned
+        files, indexes them for full-text and semantic search, and keeps long-term
+        memories that cite their source. Compiles one cited context pack per task
+        over MCP, REST, and TypeScript, Python, and Go SDKs, self-hosted or on Mirabase
+        Cloud.
+      homepage_url: https://mirabase.io
+      logo: default.png
+      repo_url: https://github.com/mirabase/mirabase
     - name: Weaviate
       description: Weaviate is an open-source vector database that stores both objects
         and vectors, allowing for the combination of vector search with structured
