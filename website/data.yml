@@ -926,6 +926,13 @@ categories:
       homepage_url: https://www.microsoft.com/en-us/research/blog/magentic-ui-an-experimental-human-centered-web-agent/
       logo: magentic-ui
       repo_url: https://github.com/microsoft/magentic-ui
+    - name: Olivares AI
+      description: Self-hosted Linux server where several people run Claude Code, Codex,
+        OpenCode and other coding agents from a browser, with cloud or local models,
+        approvals and a signed audit record.
+      homepage_url: https://olivares.ai
+      logo: olivares-ai.svg
+      repo_url: https://github.com/olivaresai/olivares
     - name: OpenManus
       description: OpenManus is an open-source project with no fortress, purely open
         ground.
