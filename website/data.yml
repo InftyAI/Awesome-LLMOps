@@ -249,6 +249,12 @@ categories:
       repo_url: https://github.com/TensorRails/warmctl
   - name: AI Gateway
     items:
+    - name: agent-spend-cap
+      description: A local proxy that stops an AI agent's model calls once a daily
+        or monthly spend limit is reached. One file, standard library only.
+      homepage_url: https://github.com/Tori-TIC/agent-spend-cap
+      logo: default.png
+      repo_url: https://github.com/Tori-TIC/agent-spend-cap
     - name: agentgateway
       description: Next Generation Agentic Proxy for AI Agents and MCP servers
       homepage_url: https://agentgateway.dev
