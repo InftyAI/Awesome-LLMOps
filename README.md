@@ -143,6 +143,7 @@
 
 ### Simulator
 
+* **[costbomb](https://github.com/swarmproof/costbomb)**: Denial-of-wallet fuzzing for AI agents — find inputs that blow up token spend and gate CI on cost regressions. ![Stars](https://img.shields.io/github/stars/swarmproof/costbomb.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/swarmproof/costbomb?color=green) ![LastCommit](https://img.shields.io/github/last-commit/swarmproof/costbomb?color=green)
 * **[Vidur](https://github.com/microsoft/vidur)**: A large-scale simulation framework for LLM inference ![Stars](https://img.shields.io/github/stars/microsoft/vidur.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/microsoft/vidur?color=green) ![LastCommit](https://img.shields.io/github/last-commit/microsoft/vidur?color=green)
 
 ### Benchmark

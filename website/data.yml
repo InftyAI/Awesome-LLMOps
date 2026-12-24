@@ -439,6 +439,12 @@ categories:
       repo_url: https://github.com/mlc-ai/xgrammar
   - name: Simulator
     items:
+    - name: costbomb
+      description: Denial-of-wallet fuzzing for AI agents — find inputs that blow
+        up token spend and gate CI on cost regressions.
+      homepage_url: https://github.com/swarmproof/costbomb
+      logo: default.png
+      repo_url: https://github.com/swarmproof/costbomb
     - name: Vidur
       description: A large-scale simulation framework for LLM inference
       homepage_url: https://github.com/microsoft/vidur
