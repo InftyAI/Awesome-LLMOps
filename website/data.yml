@@ -1005,6 +1005,13 @@ categories:
       homepage_url: https://github.com/wrightops-ai/agent-ready-repo-auditor
       logo: default.png
       repo_url: https://github.com/wrightops-ai/agent-ready-repo-auditor
+    - name: AI Crawler & robots.txt Audit CLI
+      description: Zero-dependency Python 3 CLI (MIT, maintained by MaxGrowth.ai) for auditing
+        robots.txt access across 10 major AI search and LLM crawlers plus /llms.txt
+        and /sitemap.xml availability.
+      homepage_url: https://maxgrowth.ai/en/research/ai-crawler-checker.html
+      logo: default.png
+      repo_url: https://github.com/Pocketaigc/ai-crawler-robots-audit
     - name: Aixle Flow
       description: Aixle Flow — orchestrate coding agents through durable, inspectable
         workflows.
