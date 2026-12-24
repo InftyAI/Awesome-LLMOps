@@ -323,6 +323,13 @@ categories:
       homepage_url: https://voidllm.ai
       logo: voidllm.svg
       repo_url: https://github.com/voidmind-io/voidllm
+    - name: Zooway
+      description: High-performance, self-hosted AI gateway with multi-provider failover,
+        real-time billing and multimodal support. Track every upstream attempt, bill
+        each request once.
+      homepage_url: https://zooway-dev.github.io/zooway/
+      logo: zooway.svg
+      repo_url: https://github.com/zooway-dev/zooway
   - name: LLM Router
     items:
     - name: AI Gateway
