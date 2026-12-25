@@ -1210,6 +1210,11 @@ categories:
       homepage_url: https://hindsight.vectorize.io/
       logo: hindsight.png
       repo_url: https://github.com/vectorize-io/hindsight
+    - name: Memory Cloud
+      description: Hosted cloud memory shared across Claude Code, Cursor, Codex and other coding Agents through MCP, lifecycle hooks, and a CLI.
+      homepage_url: https://www.memcloud.app
+      logo: default.png
+      repo_url: https://github.com/DomiAi2026/memory-cloud
     - name: Milvus
       description: Milvus is a high-performance, cloud-native vector database built
         for scalable vector ANN search.
