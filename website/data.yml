@@ -491,6 +491,13 @@ categories:
       homepage_url: https://github.com/fastxyz/skill-optimizer
       logo: default.png
       repo_url: https://github.com/fastxyz/skill-optimizer
+    - name: whichmodel
+      description: Tests whether an LLM API really runs the model it claims, with
+        a permutation test on many short answers, plus billing, hidden-prompt, truncation
+        and cache checks.
+      homepage_url: https://lu666by.github.io/whichmodel/
+      logo: default.png
+      repo_url: https://github.com/lu666by/whichmodel
 - name: Orchestration
   subcategories:
   - name: Application Framework
