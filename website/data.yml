@@ -1080,6 +1080,13 @@ categories:
       homepage_url: https://docs.vulnify.io
       logo: vulnify-mcp.png
       repo_url: https://github.com/vulnify/vulnify-mcp
+    - name: WikiVectors
+      description: Hourly-fresh English Wikipedia search, cited answers, infobox facts,
+        tables, and change feed for AI apps and agents via hosted MCP server, REST API,
+        and Python/JS/Go SDKs (1,000 free/mo, then $1/1k prepaid; CC BY-SA 4.0).
+      homepage_url: https://wikivectors.com
+      logo: wikivectors.svg
+      repo_url: https://github.com/wikivectors/wikivectors-js
     - name: WritBase
       description: MCP-native task management for AI agent fleets
       homepage_url: https://github.com/Writbase/writbase
