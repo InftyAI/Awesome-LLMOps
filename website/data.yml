@@ -718,6 +718,11 @@ categories:
       repo_url: https://github.com/openai/swarm
       tags:
       - experimental
+    - name: True MoA
+      description: Strict fail-closed reliability gate for Mixture of Agents (MoA) in Hermes Agent
+      homepage_url: https://github.com/sovergarden-dev/trueMoA
+      logo: default.png
+      repo_url: https://github.com/sovergarden-dev/trueMoA
   - name: Evolutionary Framework
     items:
     - name: AI-Researcher
