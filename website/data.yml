@@ -1040,6 +1040,14 @@ categories:
       homepage_url: https://help.getzep.com/graphiti
       logo: graphiti.png
       repo_url: https://github.com/getzep/graphiti
+    - name: KMP
+      description: Local-first memory for coding agents over MCP. Keeps
+        decisions with their evidence and dates as typed relations in embedded
+        SQLite, and answers UNKNOWN when nothing stored supports a reply. A shared
+        Kubernetes server with a Helm chart is available as experimental.
+      homepage_url: https://underpassai.com/kmp/
+      logo: kmp.svg
+      repo_url: https://github.com/underpass-ai/kmp
     - name: Mem0
       description: The memory layer for AI agents.
       homepage_url: https://mem0.ai/research
