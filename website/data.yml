@@ -1302,6 +1302,15 @@ categories:
       repo_url: https://github.com/LambdaTest/embody
   - name: Observation
     items:
+    - name: Caprock
+      description: 'Open-source desktop app that shows every Claude Code, Codex,
+        OpenCode and Gemini CLI session on a computer in one window:
+        which one is waiting for you, a search across past sessions, and
+        an estimated cost per session, project and pull request. Reads
+        the logs the agents already write; macOS, Windows and Linux.'
+      homepage_url: https://caprock.dev
+      logo: caprock.png
+      repo_url: https://github.com/dspv/caprock
     - name: ClawMetry
       description: Self-hosted observability for coding agents. Reads the session
         logs runtimes already write on disk, so there is no SDK and nothing in the
