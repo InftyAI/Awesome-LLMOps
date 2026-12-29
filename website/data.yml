@@ -1321,6 +1321,13 @@ categories:
       homepage_url: https://latitude.so
       logo: default.png
       repo_url: https://github.com/latitude-dev/latitude-llm
+    - name: LLM Budget Guard
+      description: Local-first LLM cost guard, token estimator, free-tier endpoint
+        health tester, and fail-closed daily USD budget cap CLI and stdio MCP server
+        backed by a local SQLite ledger (zero dependencies, MIT).
+      homepage_url: https://chaladshop.github.io/llm-budget-guard/
+      logo: default.png
+      repo_url: https://github.com/chaladshop/llm-budget-guard
     - name: Observatory
       description: Open-source TypeScript and Python SDKs for instrumenting AI agents
         and analyzing production runs, traces, sessions, feedback, and recurring patterns.
