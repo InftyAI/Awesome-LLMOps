@@ -1302,6 +1302,12 @@ categories:
       repo_url: https://github.com/LambdaTest/embody
   - name: Observation
     items:
+    - name: ai-bill-to-focus
+      description: Turns Anthropic, OpenAI and Together AI bills into FinOps FOCUS CSV
+        files, and checks any CSV against the FOCUS rules. Runs locally.
+      homepage_url: https://www.cognocient.com/tools/focus-checker
+      logo: ai-bill-to-focus.png
+      repo_url: https://github.com/cognocient-ai/ai-bill-to-focus
     - name: ClawMetry
       description: Self-hosted observability for coding agents. Reads the session
         logs runtimes already write on disk, so there is no SDK and nothing in the
