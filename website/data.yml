@@ -1339,6 +1339,12 @@ categories:
       homepage_url: https://www.glassflow.ai/rius
       logo: default.png
       repo_url: https://github.com/glassflow/rius-sdk-python
+    - name: spendfence
+      description: 'Kill switch for agent spend: per-session/project dollar caps,
+        token metering, and spend attribution for coding agents. Python CLI.'
+      homepage_url: https://pypi.org/project/spendfence/
+      logo: default.png
+      repo_url: https://github.com/arynull/spendfence
     - name: Tracekit
       description: 'Tamper-evident tracing, policy gates and cross-checks for AI agents:
         see what the agent did, and why.'
