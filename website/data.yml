@@ -617,6 +617,13 @@ categories:
       homepage_url: https://ailoy.co
       logo: default.png
       repo_url: https://github.com/brekkylab/ailoy
+    - name: Astreus
+      description: Build AI agents in TypeScript that delegate to sub-agents, remember
+        across sessions, run graph workflows and call MCP tools. Open source, npm
+        install and go.
+      homepage_url: https://astreus.pzza.works
+      logo: default.png
+      repo_url: https://github.com/astreus-ai/astreus
     - name: autogen
       description: 'A programming framework for agentic AI 🤖 PyPi: autogen-agentchat
         Discord: https://aka.ms/autogen-discord Office Hour: https://aka.ms/autogen-officehour'
@@ -1477,7 +1484,8 @@ categories:
       logo: areal.png
       repo_url: https://github.com/inclusionAI/AReaL
     - name: NeMo Gym
-      description: 'Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model.'
+      description: 'Evaluate and improve AI agents: run agents on tasks, score every
+        attempt, and use the results to optimize the agent or train the model.'
       homepage_url: https://docs.nvidia.com/nemo/gym/main/about/
       logo: nvidia.png
       repo_url: https://github.com/NVIDIA-NeMo/Gym
