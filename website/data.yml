@@ -1028,6 +1028,12 @@ categories:
       homepage_url: https://browser-use.com
       logo: browser-use.svg
       repo_url: https://github.com/browser-use/browser-use
+    - name: Claude Code Breaking Changes
+      description: Breaking changes, changed defaults and removals in Claude Code,
+        by version. Quoted from the official release notes, checked every 6 hours.
+      homepage_url: https://lidnight.app/en/intel/claude-code.html
+      logo: claude-code-breaking-changes.png
+      repo_url: https://github.com/whereisdw/claude-code-breaking-changes
     - name: CloudGPU MCP
       description: MCP server for quoting, renting and shutting down pay-as-you-go
         cloud GPUs with source-specific billing, running bounded jobs, and listing
