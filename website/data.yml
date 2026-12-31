@@ -316,6 +316,13 @@ categories:
       homepage_url: https://noveum.ai
       logo: default.png
       repo_url: https://github.com/Noveum/ai-gateway
+    - name: Tollarch
+      description: Open-source, self-hosted Go AI gateway for teams with built-in
+        OIDC sign-in, separate keys for people and service accounts sharing budgets,
+        pre-dispatch spend reservations, and per-request cost reconciliation.
+      homepage_url: https://eric.run.place/tollarch/
+      logo: tollarch.svg
+      repo_url: https://github.com/caoergou/tollarch
     - name: VoidLLM
       description: Privacy-first LLM proxy and AI gateway - load balancing, multi-provider
         routing, API key management, usage tracking, rate limiting. Self-hosted. Zero
