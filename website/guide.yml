@@ -139,9 +139,9 @@ categories:
         content: |
           RLHF (Reinforcement Learning from Human Feedback) frameworks facilitate the training of large language models (LLMs) using reinforcement learning techniques guided by human feedback. These tools provide scalable, high-performance solutions for implementing RLHF algorithms such as PPO (Proximal Policy Optimization) and DPO (Direct Preference Optimization), enabling efficient fine-tuning of LLMs to align with human preferences and improve their behavior in real-world applications.
 
-      - subcategory: "Agentic RL"
+      - subcategory: "RL"
         content: |
-          Agentic RL frameworks combine reinforcement learning techniques with agent-based architectures powered by large language models (LLMs). These frameworks enable the development of autonomous agents that can learn from interactions with their environment,
+          RL (Reinforcement Learning) frameworks and environments support the post-training of large language models (LLMs) and agents at scale. They enable models to improve their reasoning, tool use, and task completion by learning from rewards and interactions with their environment.
 
       - subcategory: "Benchmark"
         content: |

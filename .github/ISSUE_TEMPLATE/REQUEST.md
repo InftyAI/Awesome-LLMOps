@@ -51,6 +51,6 @@ assignees: ''
     - [ ] Framework
     - [ ] FineTune
     - [ ] RLHF
-    - [ ] Agentic RL
+    - [ ] RL
     - [ ] Benchmark
     - [ ] Workflow

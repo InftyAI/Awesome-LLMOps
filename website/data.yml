@@ -1469,13 +1469,28 @@ categories:
       homepage_url: https://pku-beaver.github.io
       logo: selfrlhf.png
       repo_url: https://github.com/PKU-Alignment/safe-rlhf
-  - name: Agentic RL
+  - name: RL
     items:
     - name: AReaL
       description: Lightning-Fast RL for LLM Reasoning and Agents. Made Simple & Flexible.
       homepage_url: https://inclusionai.github.io/AReaL/intro.html
       logo: areal.png
       repo_url: https://github.com/inclusionAI/AReaL
+    - name: NeMo Gym
+      description: 'Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model.'
+      homepage_url: https://docs.nvidia.com/nemo/gym/main/about/
+      logo: nvidia.png
+      repo_url: https://github.com/NVIDIA-NeMo/Gym
+    - name: NeMo RL
+      description: Scalable toolkit for efficient model reinforcement.
+      homepage_url: https://docs.nvidia.com/nemo/rl/latest/index.html
+      logo: nvidia.png
+      repo_url: https://github.com/NVIDIA-NeMo/RL
+    - name: prime-rl
+      description: Agentic RL Training at Scale.
+      homepage_url: https://github.com/PrimeIntellect-ai/prime-rl
+      logo: prime-intellect.jpg
+      repo_url: https://github.com/PrimeIntellect-ai/prime-rl
     - name: rLLM
       description: Democratizing Reinforcement Learning for LLMs
       homepage_url: https://rllm-project.readthedocs.io/en/latest/
