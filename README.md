@@ -35,7 +35,7 @@
     - [Framework](#framework)
     - [FineTune](#finetune)
     - [RLHF](#rlhf)
-    - [Agentic RL](#agentic-rl)
+    - [RL](#rl)
     - [Benchmark](#benchmark)
     - [Workflow](#workflow)
 
@@ -387,9 +387,12 @@
 * **[OpenRLHF](https://github.com/OpenLLMAI/OpenRLHF)**: An Easy-to-use, Scalable and High-performance RLHF Framework (70B+ PPO Full Tuning & Iterative DPO & LoRA & RingAttention & RFT). ![Stars](https://img.shields.io/github/stars/openllmai/openrlhf.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/openllmai/openrlhf?color=green) ![LastCommit](https://img.shields.io/github/last-commit/openllmai/openrlhf?color=green)
 * **[Self-RLHF](https://github.com/PKU-Alignment/safe-rlhf)**: Safe RLHF: Constrained Value Alignment via Safe Reinforcement Learning from Human Feedback. ![Stars](https://img.shields.io/github/stars/pku-alignment/safe-rlhf.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/pku-alignment/safe-rlhf?color=green) ![LastCommit](https://img.shields.io/github/last-commit/pku-alignment/safe-rlhf?color=green)
 
-### Agentic RL
+### RL
 
 * **[AReaL](https://github.com/inclusionAI/AReaL)**: Lightning-Fast RL for LLM Reasoning and Agents. Made Simple & Flexible. ![Stars](https://img.shields.io/github/stars/inclusionAI/AReaL.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/inclusionAI/AReaL?color=green) ![LastCommit](https://img.shields.io/github/last-commit/inclusionAI/AReaL?color=green)
+* **[NeMo Gym](https://github.com/NVIDIA-NeMo/Gym)**: Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model. ![Stars](https://img.shields.io/github/stars/nvidia-nemo/gym.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/nvidia-nemo/gym?color=green) ![LastCommit](https://img.shields.io/github/last-commit/nvidia-nemo/gym?color=green)
+* **[NeMo RL](https://github.com/NVIDIA-NeMo/RL)**: Scalable toolkit for efficient model reinforcement. ![Stars](https://img.shields.io/github/stars/nvidia-nemo/rl.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/nvidia-nemo/rl?color=green) ![LastCommit](https://img.shields.io/github/last-commit/nvidia-nemo/rl?color=green)
+* **[prime-rl](https://github.com/PrimeIntellect-ai/prime-rl)**: Agentic RL Training at Scale. ![Stars](https://img.shields.io/github/stars/primeintellect-ai/prime-rl.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/primeintellect-ai/prime-rl?color=green) ![LastCommit](https://img.shields.io/github/last-commit/primeintellect-ai/prime-rl?color=green)
 * **[rLLM](https://github.com/rllm-org/rllm)**: Democratizing Reinforcement Learning for LLMs ![Stars](https://img.shields.io/github/stars/rllm-org/rllm.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/rllm-org/rllm?color=green) ![LastCommit](https://img.shields.io/github/last-commit/rllm-org/rllm?color=green)
 * **[slime](https://github.com/THUDM/slime)**: slime is an LLM post-training framework for RL Scaling. ![Stars](https://img.shields.io/github/stars/thudm/slime.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/thudm/slime?color=green) ![LastCommit](https://img.shields.io/github/last-commit/thudm/slime?color=green)
 * **[verl](https://github.com/volcengine/verl)**: verl: Volcano Engine Reinforcement Learning for LLMs ![Stars](https://img.shields.io/github/stars/volcengine/verl.svg?style=flat&color=green) ![Contributors](https://img.shields.io/github/contributors/volcengine/verl?color=green) ![LastCommit](https://img.shields.io/github/last-commit/volcengine/verl?color=green)
