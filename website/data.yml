@@ -320,7 +320,7 @@ categories:
       description: Open-source, self-hosted Go AI gateway for teams with built-in
         OIDC sign-in, separate keys for people and service accounts sharing budgets,
         pre-dispatch spend reservations, and per-request cost reconciliation.
-      homepage_url: https://eric.run.place/tollarch/
+      homepage_url: https://tollarch.itseric.dev/
       logo: tollarch.svg
       repo_url: https://github.com/caoergou/tollarch
     - name: VoidLLM
