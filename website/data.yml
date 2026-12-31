@@ -361,6 +361,13 @@ categories:
       homepage_url: https://shahriarlabs.com/products/freelm/
       logo: freelm.png
       repo_url: https://github.com/shihabshahrier/freelm
+    - name: GoModel
+      description: Self-hosted AI gateway written in Go with OpenAI-, Anthropic- and
+        Gemini-compatible APIs, failover, caching, budgets, usage and cost tracking,
+        and Prometheus and OpenTelemetry observability.
+      homepage_url: https://gomodel.enterpilot.io
+      logo: gomodel.svg
+      repo_url: https://github.com/ENTERPILOT/GoModel
     - name: Hebo AI Gateway
       description: OpenAI-compatible /chat/completions, /embeddings & /models endpoints
       homepage_url: https://hebo.ai/gateway
