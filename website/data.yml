@@ -1050,6 +1050,15 @@ categories:
       homepage_url: https://github.com/openai/openai-cua-sample-app
       logo: openai.png
       repo_url: https://github.com/openai/openai-cua-sample-app
+    - name: QuoteMem
+      description: 'QuoteMem: open-source long-term memory for AI agents, as a local
+        MCP server. Every memory keeps the exact quote it came from, updates keep
+        the old version, and a forget stays forgotten. Works with Claude Code, Codex
+        CLI, Cursor, Gemini CLI, OpenCode, Cline, goose, OpenClaw, DSH and any MCP
+        client. MIT.'
+      homepage_url: https://quotemem.github.io/QuoteMem/
+      logo: quotemem.png
+      repo_url: https://github.com/QuoteMem/QuoteMem
     - name: SidClaw
       description: The approval and accountability layer for AI agents. Identity →
         Policy → Approval → Trace. 13 framework integrations. Free during early access.
