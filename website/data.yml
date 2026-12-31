@@ -254,6 +254,11 @@ categories:
       homepage_url: https://agentgateway.dev
       logo: agentgateway.svg
       repo_url: https://github.com/agentgateway/agentgateway
+    - name: AISIX
+      description: Self-hosted Rust gateway with OpenAI and Anthropic Messages APIs, model routing and failover.
+      homepage_url: https://api7.ai/ai-gateway
+      logo: aisix.svg
+      repo_url: https://github.com/api7/aisix
     - name: APISIX
       description: The Cloud-Native API Gateway and AI Gateway with extensive plugin
         system and AI capabilities.
