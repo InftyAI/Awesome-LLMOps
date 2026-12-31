@@ -1035,6 +1035,12 @@ categories:
       homepage_url: https://cloudgpu.app/docs/mcp
       logo: default.png
       repo_url: https://github.com/cloudgpu-app/cloudgpu-mcp
+    - name: Forgetless
+      description: Forgetless is a Rust crate that ranks, chunks and compresses prompts,
+        files, PDFs, images and code into a context block that fits your token budget.
+      homepage_url: https://forgetless.pzza.works
+      logo: forgetless.svg
+      repo_url: https://github.com/pzzaworks/forgetless
     - name: Graphiti
       description: Build real-time knowledge graphs for AI agents.
       homepage_url: https://help.getzep.com/graphiti
@@ -1477,7 +1483,8 @@ categories:
       logo: areal.png
       repo_url: https://github.com/inclusionAI/AReaL
     - name: NeMo Gym
-      description: 'Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model.'
+      description: 'Evaluate and improve AI agents: run agents on tasks, score every
+        attempt, and use the results to optimize the agent or train the model.'
       homepage_url: https://docs.nvidia.com/nemo/gym/main/about/
       logo: nvidia.png
       repo_url: https://github.com/NVIDIA-NeMo/Gym
