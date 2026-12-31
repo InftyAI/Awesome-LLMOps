@@ -316,6 +316,13 @@ categories:
       homepage_url: https://noveum.ai
       logo: default.png
       repo_url: https://github.com/Noveum/ai-gateway
+    - name: Provant
+      description: 'Self-hosted AI gateway: switch models and providers mid-conversation
+        with signed reasoning kept intact, and charge each customer by your prices.
+        The core that decides both is written in Lean, with machine-checked proofs.'
+      homepage_url: https://github.com/SPLOX-HQ/provant
+      logo: default.png
+      repo_url: https://github.com/SPLOX-HQ/provant
     - name: VoidLLM
       description: Privacy-first LLM proxy and AI gateway - load balancing, multi-provider
         routing, API key management, usage tracking, rate limiting. Self-hosted. Zero
