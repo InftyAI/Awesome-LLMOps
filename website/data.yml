@@ -1012,6 +1012,12 @@ categories:
       homepage_url: https://github.com/wrightops-ai/agent-ready-repo-auditor
       logo: default.png
       repo_url: https://github.com/wrightops-ai/agent-ready-repo-auditor
+    - name: AI Model Retirement Dates
+      description: Announced shutdown dates for Claude, OpenAI, Gemini API and GitHub
+        Copilot models. JSON, CSV, .ics. CC BY 4.0. Refreshed daily from syntaxradar.com
+      homepage_url: https://syntaxradar.com/ai-model-retirements
+      logo: default.png
+      repo_url: https://github.com/BlackHawk404/ai-model-retirement-dates
     - name: Aixle Flow
       description: Aixle Flow — orchestrate coding agents through durable, inspectable
         workflows.
