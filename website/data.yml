@@ -916,6 +916,13 @@ categories:
       homepage_url: https://vostride.com/docs/agent-qa
       logo: agent-qa.svg
       repo_url: https://github.com/vostride/agent-qa
+    - name: aiFetchly
+      description: aiFetchly is an Desktop AI Agent for Business Automation, include
+        function of local knowledge, browser automation, installable skills, scheduled
+        tasks, plugins
+      homepage_url: https://www.aifetchly.com
+      logo: default.png
+      repo_url: https://github.com/robertzengcn/aiFetchly
     - name: goose
       description: an open source, extensible AI agent that goes beyond code suggestions
         - install, execute, edit, and test with any LLM
