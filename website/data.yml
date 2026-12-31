@@ -1242,6 +1242,13 @@ categories:
       repo_url: https://github.com/ZIZKA-AI-SL/ZizkaDB
   - name: Sandbox
     items:
+    - name: boxfork
+      description: 'The open-source AI sandbox for agents: CPU and GPU sandboxes that
+        you can snapshot and fork, on your own machine. A self-hosted alternative
+        to E2B, Modal and Daytona.'
+      homepage_url: https://boxfork.dev
+      logo: default.png
+      repo_url: https://github.com/mvplab-ai/boxfork
     - name: BoxLite
       description: The micro-VM for AI agents — light enough to embed on your laptop,
         elastic enough to power an agentic cloud.
