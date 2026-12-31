@@ -1259,6 +1259,13 @@ categories:
       homepage_url: https://daytona.io
       logo: daytona.png
       repo_url: https://github.com/daytonaio/daytona
+    - name: Depot Sandboxes
+      description: TypeScript SDK for Depot Sandboxes, hosted Linux microVMs for AI
+        agents on x86-64 or ARM64 with Docker, file access and file snapshots. The
+        SDK is open source and in beta; the sandboxes are a paid service.
+      homepage_url: https://depot.dev/docs/sandboxes/overview
+      logo: default.png
+      repo_url: https://github.com/depot/sandbox-sdk
     - name: E2B
       description: Secure open source cloud runtime for AI apps & AI agents.
       homepage_url: https://e2b.dev/docs
