@@ -1314,6 +1314,12 @@ categories:
       homepage_url: https://latitude.so
       logo: default.png
       repo_url: https://github.com/latitude-dev/latitude-llm
+    - name: MemTrace
+      description: 'Self-hosted observability for AI agents: OpenTelemetry traces,
+        PII masking and RBAC, running on your own Kubernetes.'
+      homepage_url: https://martia-es.github.io/memtrace/
+      logo: default.png
+      repo_url: https://github.com/martia-es/memtrace
     - name: Observatory
       description: Open-source TypeScript and Python SDKs for instrumenting AI agents
         and analyzing production runs, traces, sessions, feedback, and recurring patterns.
