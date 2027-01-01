@@ -1359,6 +1359,13 @@ categories:
       homepage_url: https://www.traceloop.com/openllmetry
       logo: openllmetry.png
       repo_url: https://github.com/traceloop/openllmetry
+    - name: Reduce AI Costs
+      description: Records OpenAI and Anthropic token usage locally and
+        compares cost per successful request, latency and failure rates with
+        a Cheaper Inference pilot.
+      homepage_url: https://github.com/cheaper-inference/reduce-ai-costs
+      logo: reduce-ai-costs.png
+      repo_url: https://github.com/cheaper-inference/reduce-ai-costs
     - name: Rius
       description: OpenTelemetry-native agent observability by GlassFlow. Traces every
         LLM call, tool call and agent step, with cost per call, alerts, and Claude
