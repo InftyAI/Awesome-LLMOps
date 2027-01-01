@@ -68,6 +68,13 @@ categories:
       homepage_url: https://mlserver.readthedocs.io/
       logo: mlserver.png
       repo_url: https://github.com/SeldonIO/MLServer
+    - name: nanoserve
+      description: A small readable LLM inference engine in PyTorch with PagedAttention,
+        prefix caching, continuous batching and speculative decoding, which records
+        every scheduler decision for step-by-step replay.
+      homepage_url: https://lu666by.github.io/nanoserve/
+      logo: default.png
+      repo_url: https://github.com/lu666by/nanoserve
     - name: Nvidia Dynamo
       description: A Datacenter Scale Distributed Inference Serving Framework.
       homepage_url: https://developer.nvidia.com/dynamo
