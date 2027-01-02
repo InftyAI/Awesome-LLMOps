@@ -1062,6 +1062,11 @@ categories:
       homepage_url: https://github.com/openai/openai-cua-sample-app
       logo: openai.png
       repo_url: https://github.com/openai/openai-cua-sample-app
+    - name: RemMap
+      description: Local security scanner for AI agents, MCP configurations and agent skills, with analysis of context and token optimization opportunities.
+      homepage_url: https://remmap.com
+      logo: default.png
+      repo_url: https://github.com/remmapai/remmap
     - name: SidClaw
       description: The approval and accountability layer for AI agents. Identity →
         Policy → Approval → Trace. 13 framework integrations. Free during early access.
