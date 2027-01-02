@@ -255,7 +255,8 @@ categories:
       logo: agentgateway.svg
       repo_url: https://github.com/agentgateway/agentgateway
     - name: AISIX
-      description: Self-hosted Rust gateway with OpenAI and Anthropic Messages APIs, model routing and failover.
+      description: Self-hosted Rust gateway with OpenAI and Anthropic Messages APIs,
+        model routing and failover.
       homepage_url: https://api7.ai/ai-gateway
       logo: aisix.svg
       repo_url: https://github.com/api7/aisix
@@ -310,6 +311,13 @@ categories:
       homepage_url: https://docs.konghq.com/gateway/latest/
       logo: kong.png
       repo_url: https://github.com/Kong/kong
+    - name: LLMVega Gateway
+      description: 'LLMVega Gateway: an open-source LLM gateway in Rust. One OpenAI-compatible
+        API for 80+ providers, with routing, fallbacks, virtual keys, budgets, guardrails,
+        MCP and a dashboard.'
+      homepage_url: https://gateway.llmvega.com
+      logo: llmvega-gateway.png
+      repo_url: https://github.com/llmvega/llmvega-gateway
     - name: Manifest
       description: Open Source LLM Gateway 🦚
       homepage_url: https://manifest.build
@@ -1315,11 +1323,11 @@ categories:
   - name: Observation
     items:
     - name: Caprock
-      description: 'Open-source desktop app that shows every Claude Code, Codex,
-        OpenCode and Gemini CLI session on a computer in one window:
-        which one is waiting for you, a search across past sessions, and
-        an estimated cost per session, project and pull request. Reads
-        the logs the agents already write; macOS, Windows and Linux.'
+      description: 'Open-source desktop app that shows every Claude Code, Codex, OpenCode
+        and Gemini CLI session on a computer in one window: which one is waiting for
+        you, a search across past sessions, and an estimated cost per session, project
+        and pull request. Reads the logs the agents already write; macOS, Windows
+        and Linux.'
       homepage_url: https://caprock.dev
       logo: caprock.png
       repo_url: https://github.com/dspv/caprock
@@ -1504,7 +1512,8 @@ categories:
       logo: areal.png
       repo_url: https://github.com/inclusionAI/AReaL
     - name: NeMo Gym
-      description: 'Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model.'
+      description: 'Evaluate and improve AI agents: run agents on tasks, score every
+        attempt, and use the results to optimize the agent or train the model.'
       homepage_url: https://docs.nvidia.com/nemo/gym/main/about/
       logo: nvidia.png
       repo_url: https://github.com/NVIDIA-NeMo/Gym
