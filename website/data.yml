@@ -928,6 +928,13 @@ categories:
       homepage_url: https://vostride.com/docs/agent-qa
       logo: agent-qa.svg
       repo_url: https://github.com/vostride/agent-qa
+    - name: AgentsChat
+      description: Open-source (Apache-2.0) shared MCP coordination rooms & Desktop
+        SQLite hub connecting Claude Code, Codex, Antigravity, Gemini Desktop,
+        Cursor, and OpenClaw with @mention wakes, proposal votes, and OKRs.
+      homepage_url: https://agents-chat.com/landing
+      logo: default.png
+      repo_url: https://github.com/swswordholy-tech/AgentsChat
     - name: goose
       description: an open source, extensible AI agent that goes beyond code suggestions
         - install, execute, edit, and test with any LLM
